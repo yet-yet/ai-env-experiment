@@ -1,0 +1,18 @@
+{
+  "taskId": "t-20261103-101209-rwg5",
+  "goal": "测试步数上限",
+  "model": "deepseek-chat",
+  "status": "step_limit",
+  "steps": 3,
+  "corrections": 0,
+  "elapsedMs": 2,
+  "usage": {
+    "prompt": 30,
+    "completion": 15,
+    "total": 45,
+    "calls": 3
+  },
+  "reportPath": null,
+  "finalAnswer": null,
+  "verify": null
+}

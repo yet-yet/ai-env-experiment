@@ -1,0 +1,70 @@
+{
+  "taskId": "t-20261103-101209-l6zm",
+  "goal": "测试白名单",
+  "model": "deepseek-chat",
+  "status": "verify_failed",
+  "steps": 3,
+  "corrections": 1,
+  "elapsedMs": 2,
+  "usage": {
+    "prompt": 30,
+    "completion": 15,
+    "total": 45,
+    "calls": 3
+  },
+  "reportPath": null,
+  "finalAnswer": "放弃",
+  "verify": {
+    "ok": false,
+    "passed": 0,
+    "total": 0,
+    "checks": [],
+    "failed": [
+      {
+        "id": "missing_report",
+        "label": "报告文件",
+        "hint": "Agent 没有成功写出报告文件（write_report 未被调用或被拒绝）"
+      }
+    ],
+    "facts": {
+      "dataset": "events-2026-w43.csv",
+      "rowCount": 56,
+      "dateFrom": "2026-10-19",
+      "dateTo": "2026-10-25",
+      "totalMinutes": 1480,
+      "sleepMinutes": 136,
+      "alarmTotal": 12,
+      "l3Count": 7,
+      "topApp": {
+        "name": "douyin",
+        "minutes": 507
+      },
+      "topL3Category": {
+        "name": "色情低俗",
+        "count": 3
+      },
+      "appTotals": [
+        {
+          "app": "douyin",
+          "minutes": 507
+        },
+        {
+          "app": "bilibili",
+          "minutes": 429
+        },
+        {
+          "app": "kuaishou",
+          "minutes": 270
+        },
+        {
+          "app": "game-xy",
+          "minutes": 183
+        },
+        {
+          "app": "xiaohongshu",
+          "minutes": 91
+        }
+      ]
+    }
+  }
+}

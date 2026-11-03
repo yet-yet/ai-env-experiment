@@ -1,0 +1,3 @@
+{"ts":"2026-11-03T02:12:09.199Z","taskId":"t-20261103-101209-i65m","seq":1,"type":"run_start","goal":"测试模型失败","model":"deepseek-chat"}
+{"ts":"2026-11-03T02:12:09.199Z","taskId":"t-20261103-101209-i65m","seq":2,"type":"model_error","step":1,"code":"AUTH","message":"接口返回 401","attempts":1}
+{"ts":"2026-11-03T02:12:09.200Z","taskId":"t-20261103-101209-i65m","seq":3,"type":"run_end","status":"model_error","steps":0}

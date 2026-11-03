@@ -1,0 +1,18 @@
+{
+  "taskId": "t-20261103-101227-a7mc",
+  "goal": "测试超时",
+  "model": "deepseek-chat",
+  "status": "model_error",
+  "steps": 0,
+  "corrections": 0,
+  "elapsedMs": 0,
+  "usage": {
+    "prompt": 0,
+    "completion": 0,
+    "total": 0,
+    "calls": 0
+  },
+  "reportPath": null,
+  "finalAnswer": null,
+  "verify": null
+}

@@ -1,0 +1,13 @@
+✓ C1 正常完成｜正常｜status=success｜8448 ms
+✓ C2 参数错误｜参数｜status=success｜5 ms
+✓ C3 未知工具｜权限｜status=verify_failed｜2 ms
+✓ C4 工具异常｜工具｜status=success｜5 ms
+✓ C5 步数上限｜限制｜status=step_limit｜2 ms
+✓ C6 人工确认-拒绝｜确认｜status=verify_failed｜3 ms
+✓ C7 人工确认-同意｜确认｜status=success｜3 ms
+✓ C8 模型超时｜异常｜status=model_error｜1 ms
+
+────────────────────────────────────────────────────────────────────────
+用例结果：8/8 通过
+────────────────────────────────────────────────────────────────────────
+保存：runs\cases-2026-11-03T02-12-18-831Z\cases.json

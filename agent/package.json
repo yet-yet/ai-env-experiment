@@ -1,0 +1,15 @@
+{
+  "name": "qingdun-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "青盾周报生成 Agent 与运行时 Harness（实验6）",
+  "scripts": {
+    "data": "node scripts/make-data.mjs",
+    "tools": "node src/cli.mjs tools",
+    "run": "node src/cli.mjs run",
+    "test": "node --test",
+    "demo": "node src/cli.mjs demo",
+    "cases": "node src/cli.mjs cases"
+  }
+}

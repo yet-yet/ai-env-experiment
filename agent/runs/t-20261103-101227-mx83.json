@@ -1,0 +1,18 @@
+{
+  "taskId": "t-20261103-101227-mx83",
+  "goal": "测试步数上限",
+  "model": "deepseek-chat",
+  "status": "step_limit",
+  "steps": 3,
+  "corrections": 0,
+  "elapsedMs": 2,
+  "usage": {
+    "prompt": 300,
+    "completion": 120,
+    "total": 420,
+    "calls": 3
+  },
+  "reportPath": null,
+  "finalAnswer": null,
+  "verify": null
+}

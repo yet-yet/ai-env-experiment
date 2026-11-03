@@ -1,0 +1,108 @@
+{
+  "taskId": "t-20261103-101209-2ok5",
+  "goal": "测试校验失败",
+  "model": "deepseek-chat",
+  "status": "verify_failed",
+  "steps": 3,
+  "corrections": 1,
+  "elapsedMs": 4,
+  "usage": {
+    "prompt": 30,
+    "completion": 15,
+    "total": 45,
+    "calls": 3
+  },
+  "reportPath": "reports/test-harness-wrong.md",
+  "finalAnswer": "还是这样",
+  "verify": {
+    "ok": false,
+    "passed": 3,
+    "total": 4,
+    "checks": [
+      {
+        "id": "total_minutes",
+        "label": "总使用时长（分钟）",
+        "expected": 1480,
+        "pass": true,
+        "evidence": "- 总使用时长：1480 分钟",
+        "hint": null
+      },
+      {
+        "id": "l3_count",
+        "label": "L3 硬报警条数",
+        "expected": 7,
+        "pass": true,
+        "evidence": "- L3 硬报警：7 条",
+        "hint": null
+      },
+      {
+        "id": "sleep_minutes",
+        "label": "睡眠时段使用时长（分钟）",
+        "expected": 136,
+        "pass": false,
+        "evidence": null,
+        "hint": "报告里没有找到包含「睡眠时段」且带 136 的那一行"
+      },
+      {
+        "id": "top_app",
+        "label": "使用时长最长的应用名",
+        "expected": "douyin",
+        "pass": true,
+        "evidence": "- 使用时长最长的应用：douyin（507 分钟）",
+        "hint": null
+      }
+    ],
+    "failed": [
+      {
+        "id": "sleep_minutes",
+        "label": "睡眠时段使用时长（分钟）",
+        "expected": 136,
+        "pass": false,
+        "evidence": null,
+        "hint": "报告里没有找到包含「睡眠时段」且带 136 的那一行"
+      }
+    ],
+    "facts": {
+      "dataset": "events-2026-w43.csv",
+      "rowCount": 56,
+      "dateFrom": "2026-10-19",
+      "dateTo": "2026-10-25",
+      "totalMinutes": 1480,
+      "sleepMinutes": 136,
+      "alarmTotal": 12,
+      "l3Count": 7,
+      "topApp": {
+        "name": "douyin",
+        "minutes": 507
+      },
+      "topL3Category": {
+        "name": "色情低俗",
+        "count": 3
+      },
+      "appTotals": [
+        {
+          "app": "douyin",
+          "minutes": 507
+        },
+        {
+          "app": "bilibili",
+          "minutes": 429
+        },
+        {
+          "app": "kuaishou",
+          "minutes": 270
+        },
+        {
+          "app": "game-xy",
+          "minutes": 183
+        },
+        {
+          "app": "xiaohongshu",
+          "minutes": 91
+        }
+      ]
+    },
+    "reportChars": 84,
+    "reportPath": "D:\\work\\软件应用开发\\agent\\reports\\test-harness-wrong.md"
+  }
+}

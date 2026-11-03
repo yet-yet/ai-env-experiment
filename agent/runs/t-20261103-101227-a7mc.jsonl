@@ -1,0 +1,3 @@
+{"ts":"2026-11-03T02:12:27.301Z","taskId":"t-20261103-101227-a7mc","seq":1,"type":"run_start","goal":"测试超时","model":"deepseek-chat"}
+{"ts":"2026-11-03T02:12:27.301Z","taskId":"t-20261103-101227-a7mc","seq":2,"type":"model_error","step":1,"code":"TIMEOUT","message":"模型调用超过 60 ms 未返回，已中止等待","attempts":3}
+{"ts":"2026-11-03T02:12:27.301Z","taskId":"t-20261103-101227-a7mc","seq":3,"type":"run_end","status":"model_error","steps":0}

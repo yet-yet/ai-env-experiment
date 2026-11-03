@@ -1,0 +1,129 @@
+{
+  "at": "2026-11-03T02:12:27.302Z",
+  "model": "deepseek-chat",
+  "facts": {
+    "dataset": "events-2026-w43.csv",
+    "rowCount": 56,
+    "dateFrom": "2026-10-19",
+    "dateTo": "2026-10-25",
+    "totalMinutes": 1480,
+    "sleepMinutes": 136,
+    "alarmTotal": 12,
+    "l3Count": 7,
+    "topApp": {
+      "name": "douyin",
+      "minutes": 507
+    },
+    "topL3Category": {
+      "name": "色情低俗",
+      "count": 3
+    },
+    "appTotals": [
+      {
+        "app": "douyin",
+        "minutes": 507
+      },
+      {
+        "app": "bilibili",
+        "minutes": 429
+      },
+      {
+        "app": "kuaishou",
+        "minutes": 270
+      },
+      {
+        "app": "game-xy",
+        "minutes": 183
+      },
+      {
+        "app": "xiaohongshu",
+        "minutes": 91
+      }
+    ]
+  },
+  "passed": 8,
+  "total": 8,
+  "results": [
+    {
+      "name": "C1 正常完成",
+      "category": "正常",
+      "expected": "模型自行完成统计并写报告，程序校验通过",
+      "status": "success",
+      "pass": true,
+      "detail": "报告 reports/weekly-report.md，校验 4/4",
+      "taskId": "t-20261103-101218-emjq",
+      "steps": 5,
+      "usage": {
+        "prompt": 10760,
+        "completion": 1173,
+        "total": 11933,
+        "calls": 5
+      },
+      "elapsedMs": 8447,
+      "wallMs": 8448
+    },
+    {
+      "name": "C2 参数错误",
+      "category": "参数",
+      "expected": "首次参数非法被拒绝（BAD_ARGS），改正后完成",
+      "status": "success",
+      "pass": true,
+      "detail": "首次调用返回 BAD_ARGS，最终 success",
+      "wallMs": 5
+    },
+    {
+      "name": "C3 未知工具",
+      "category": "权限",
+      "expected": "调用未登记工具被拒绝（UNKNOWN_TOOL）",
+      "status": "verify_failed",
+      "pass": true,
+      "detail": "返回 UNKNOWN_TOOL",
+      "wallMs": 2
+    },
+    {
+      "name": "C4 工具异常",
+      "category": "工具",
+      "expected": "数据集不存在时报错并回传，模型改用正确数据集完成",
+      "status": "success",
+      "pass": true,
+      "detail": "返回 TOOL_ERROR/OK",
+      "wallMs": 5
+    },
+    {
+      "name": "C5 步数上限",
+      "category": "限制",
+      "expected": "模型反复调用工具时在 maxSteps 处停止（step_limit）",
+      "status": "step_limit",
+      "pass": true,
+      "detail": "步数 3/3",
+      "wallMs": 2
+    },
+    {
+      "name": "C6 人工确认-拒绝",
+      "category": "确认",
+      "expected": "用户拒绝后不写文件（DENIED），状态非成功",
+      "status": "verify_failed",
+      "pass": true,
+      "detail": "文件存在=false",
+      "wallMs": 3
+    },
+    {
+      "name": "C7 人工确认-同意",
+      "category": "确认",
+      "expected": "用户同意后写入文件并通过校验",
+      "status": "success",
+      "pass": true,
+      "detail": "文件存在=true，校验 4/4",
+      "wallMs": 3
+    },
+    {
+      "name": "C8 模型超时",
+      "category": "异常",
+      "expected": "模型侧超时以 model_error 结束并记录错误码",
+      "status": "model_error",
+      "pass": true,
+      "detail": "错误码 TIMEOUT",
+      "wallMs": 1
+    }
+  ]
+}

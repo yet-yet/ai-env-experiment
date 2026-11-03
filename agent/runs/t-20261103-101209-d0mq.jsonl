@@ -1,0 +1,3 @@
+{"ts":"2026-11-03T02:12:09.195Z","taskId":"t-20261103-101209-d0mq","seq":1,"type":"run_start","goal":"测试总超时","model":"deepseek-chat"}
+{"ts":"2026-11-03T02:12:09.195Z","taskId":"t-20261103-101209-d0mq","seq":2,"type":"stop","reason":"total_timeout","step":1,"elapsedMs":0}
+{"ts":"2026-11-03T02:12:09.195Z","taskId":"t-20261103-101209-d0mq","seq":3,"type":"run_end","status":"timeout","steps":0}
