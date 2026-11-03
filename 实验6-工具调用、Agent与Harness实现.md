@@ -1,4 +1,4 @@
-﻿# 实验6：工具调用、Agent与Harness实现
+# 实验6：工具调用、Agent与Harness实现
 
 ## 学习通提交说明
 
@@ -441,7 +441,8 @@ node ../scripts/exp6/figs.mjs  # 8. （可选）重新生成图表
 
 - 仓库：https://github.com/yet-yet/ai-env-experiment
 - 代码路径：`agent/`（工具 `src/tools/`、Agent 与 Harness `src/harness.mjs`、测试 `test/`、运行记录 `runs/`）
-- 本次提交：见文末 Commit 号（`agent/`、`scripts/exp6/`、`素材/E6-*.png` 与本报告同一次提交）。
+- 本次提交：**`d2cb6a5`**（`feat: implement experiment 6 single agent with tool calling and runtime harness`），已推送到 `main`；`agent/`、`scripts/exp6/`、`素材/E6-*.png` 与本报告在同一次提交中。
+- 内容规模：85 个文件；`agent/src` 11 个源文件、5 个测试文件 48 个用例、`runs/` 下 24 份逐事件日志。
 - `.env.local` 与密钥**不在仓库内**（`.gitignore` 已忽略 `.env.*`，仅保留 `.env.example`）；日志中的密钥只显示前 6 位与后 4 位。
 
 ## 4. 实验小结
