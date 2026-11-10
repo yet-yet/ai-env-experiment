@@ -1,0 +1,15 @@
+{
+  "name": "qingdun-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "青盾核心 AI 能力原型：内容风险判定与家长处置建议（实验7）",
+  "scripts": {
+    "one": "node src/cli.mjs one",
+    "demo": "node src/cli.mjs demo",
+    "baseline": "node src/cli.mjs baseline",
+    "eval": "node src/cli.mjs eval",
+    "cases": "node src/cli.mjs cases",
+    "test": "node --test"
+  }
+}
