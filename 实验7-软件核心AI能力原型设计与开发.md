@@ -369,6 +369,8 @@ node ../scripts/exp7/figs.mjs       # 重新生成图表
 - 仓库：https://github.com/yet-yet/ai-env-experiment
 - 第 1 周初版：**`f9bfb40`**，Tag **`exp7-v1`**（`feat(exp7): week 1 - content risk triage prototype v1 + keyword baseline`）
 - 第 2 周修订版：**`561bc6a`**，Tag **`exp7-v2`**（`feat(exp7): week 2 - grounded, schema-checked triage v2 + 42 unit tests`）
+- 报告与图表：**`0288c9d`**（`docs(exp7): report, figures and build scripts for the prototype`）
+- 两个 Tag 已推送到远端，可直接检出对比：`git checkout exp7-v1` / `git checkout exp7-v2`
 - 改动范围：`guard/`（原型、评测集、测试、运行记录）、`scripts/exp7/`（图表）、`素材/E7-*.png` 与本报告
 - 密钥：`.env.local` 未提交（`.gitignore` 已忽略 `.env.*`，仅保留 `.env.example`）；日志与截图中只显示前 6 位与后 4 位
 
