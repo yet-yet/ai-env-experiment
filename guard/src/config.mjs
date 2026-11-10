@@ -1,4 +1,4 @@
-import fs from "node:fs";
+﻿import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -35,8 +35,15 @@ export const config = {
   maxTokens: num("LLM_MAX_TOKENS", 1600),
   timeoutMs: num("LLM_TIMEOUT_MS", 60000),
   maxRetries: num("LLM_MAX_RETRIES", 2),
-  // 原型版本：v1（第 1 周）
-  version: pick("GUARD_VERSION", "v1")
+  // 原型版本：v1（第 1 周）/ v2（第 2 周）
+  version: pick("GUARD_VERSION", "v2"),
+  // 检索：进入上下文的最大片段数与相关性门槛
+  topK: num("GUARD_TOPK", 3),
+  minCoverage: num("GUARD_MIN_COVERAGE", 0.25),
+  // 低置信度转人工复核的阈值（v2）
+  reviewConfidence: num("GUARD_REVIEW_CONFIDENCE", 0.55),
+  // 输出不合格时的修复重试次数（v2）
+  repairAttempts: num("GUARD_REPAIR_ATTEMPTS", 1)
 };
 
 export function maskSecret(value = config.apiKey) {
@@ -51,3 +58,4 @@ export function requireConfig() {
   }
   return config;
 }
+
