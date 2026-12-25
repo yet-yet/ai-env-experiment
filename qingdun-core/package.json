@@ -1,0 +1,16 @@
+{
+  "name": "qingdun-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "青盾基础功能：分档策略、时长统计与分级报警的业务闭环",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test",
+    "seed": "node scripts/seed.mjs",
+    "reset": "node scripts/seed.mjs --reset"
+  }
+}

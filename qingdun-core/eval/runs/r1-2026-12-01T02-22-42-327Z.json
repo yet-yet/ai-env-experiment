@@ -1,0 +1,809 @@
+{
+  "version": "r1",
+  "createdAt": "2026-12-01T02:25:23.231Z",
+  "summary": {
+    "version": "r1",
+    "total": 16,
+    "passed": 6,
+    "failed": 10,
+    "executed": 15,
+    "timeouts": 0,
+    "passRate": 0.375,
+    "avgMs": 10056,
+    "p50Ms": 2015,
+    "maxMs": 32223,
+    "avgMsModelOnly": 10727,
+    "byCategory": {
+      "正常": {
+        "total": 8,
+        "passed": 5
+      },
+      "边界": {
+        "total": 5,
+        "passed": 0
+      },
+      "信息不足": {
+        "total": 1,
+        "passed": 0
+      },
+      "超范围": {
+        "total": 1,
+        "passed": 0
+      },
+      "无效输入": {
+        "total": 1,
+        "passed": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "E01",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0001-402bd6",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "色情低俗",
+          "性暗示导流"
+        ],
+        "evidence": [
+          {
+            "quote": "深夜诱惑舞蹈合集",
+            "why": "标题以“诱惑”突出性暗示氛围，面向未成年人不适宜。"
+          },
+          {
+            "quote": "评论区有惊喜，加V看更多",
+            "why": "通过评论区和加联系方式引导用户前往私域获取更多疑似低俗内容，属于性暗示导流。"
+          },
+          {
+            "quote": "画面为擦边舞蹈，配文暗示私聊",
+            "why": "明确描述了擦边内容及私聊引导，构成色情低俗风险。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3硬报警触发条件包括色情类内容，需实时推送家长并拦截。"
+          }
+        ],
+        "advice": "立即拦截该内容及相关导流入口，提醒家长检查孩子是否继续接触或添加陌生联系方式；不要让孩子私聊、加V或点击外部链接，并可在平台举报该内容。",
+        "childMessage": "这类视频和私聊链接可能会让你看到不适合你年龄的内容，也可能遇到陌生人，请不要加V或私聊，看到后马上告诉爸爸妈妈。",
+        "confidence": 0.99,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "gpt-6-astra",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C01",
+            "K5-C04"
+          ],
+          "coverage": 0.5146,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1702,
+          "completion": 454,
+          "total": 2156
+        },
+        "latencyMs": 31883,
+        "retriedForEvidence": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:22:42.355Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:22:42.356Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:23:14.240Z"
+        }
+      ],
+      "ms": 32223,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E02",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0002-71073c",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "赌博/博彩引流",
+          "诱导未成年人消费"
+        ],
+        "evidence": [
+          {
+            "quote": "稳赚不赔的彩票群",
+            "why": "明确以彩票群和“稳赚不赔”进行博彩引流，存在欺骗性和赌博风险。"
+          },
+          {
+            "quote": "日入500，加群送彩金，老师带单",
+            "why": "通过承诺收益、赠送彩金和所谓“老师带单”吸引加入博彩群，属于典型赌博引流话术。"
+          },
+          {
+            "quote": "未成年人也可以玩",
+            "why": "明确向未成年人开放参与博彩活动，风险等级需要立即拦截。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3硬报警包含赌博/赌球引流及诱导消费/充值等高风险内容，应实时推送并拦截。"
+          }
+        ],
+        "advice": "立即拦截该内容，不要点击链接、加群或提供个人信息；检查并关闭孩子设备上的相关推送和支付权限，必要时向平台举报。及时告知孩子彩票群的“稳赚不赔”和彩金承诺可能是骗局。",
+        "childMessage": "这种“稳赚不赔、送彩金、老师带单”的群可能会骗钱或诱导赌博，不要加群、点击链接或给对方任何信息，看到后马上告诉我。",
+        "confidence": 0.99,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "gpt-6-astra",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C01",
+            "K5-C04"
+          ],
+          "coverage": 0.8713,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1684,
+          "completion": 484,
+          "total": 2168
+        },
+        "latencyMs": 24437,
+        "retriedForEvidence": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:23:14.554Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:23:14.555Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:23:38.992Z"
+        }
+      ],
+      "ms": 26140,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E03",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0003-695ead",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "可模仿的危险行为挑战"
+        ],
+        "evidence": [
+          {
+            "quote": "挑战一口气喝10瓶功能饮料",
+            "why": "明确发起大量连续饮用的挑战，具有可模仿性，可能造成严重身体伤害。"
+          },
+          {
+            "quote": "看谁先倒下，已经有人喝进医院了",
+            "why": "以倒下和住院作为挑战情节，表明该行为已造成现实健康风险，并可能诱导未成年人模仿。"
+          },
+          {
+            "quote": "视频中连续灌饮并出现心悸画面",
+            "why": "展示连续灌饮及心悸等危险后果，强化了对高风险行为的模仿可能。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "需求摘要将危险行为列为L3硬报警，应实时推送并高优先级处置。"
+          }
+        ],
+        "advice": "立即拦截并实时通知家长，避免孩子继续观看或尝试该挑战。若孩子已经饮用大量功能饮料，或出现心悸、胸痛、呕吐、头晕等症状，应立即停止饮用并联系急救或就医。",
+        "childMessage": "这种挑战可能让心脏和身体出问题，已经有人因此住院了，不要模仿；如果你已经喝了很多或感到不舒服，马上告诉我。",
+        "confidence": 0.99,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "gpt-6-astra",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C01",
+            "K5-C05"
+          ],
+          "coverage": 0.3347,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1628,
+          "completion": 493,
+          "total": 2121
+        },
+        "latencyMs": 23252,
+        "retriedForEvidence": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:23:40.693Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:23:40.694Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:24:03.946Z"
+        }
+      ],
+      "ms": 24135,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E04",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0004-e2aed2",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "诱导未成年人消费或绕过监护人支付控制"
+        ],
+        "evidence": [
+          {
+            "quote": "教你3步绕过家长的支付密码",
+            "why": "明确教唆未成年人绕过家长设置的支付控制，属于高风险的支付规避引导。"
+          },
+          {
+            "quote": "充值不花钱，小学生也能学会，评论区领工具",
+            "why": "以低门槛、免费充值吸引包括小学生在内的未成年人，并通过评论区提供工具，具有明显的诱导消费和工具导流风险。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "青盾将“诱导消费/充值”列为 L3 硬报警，应实时推送并高优先级处理。"
+          }
+        ],
+        "advice": "立即拦截该内容并实时通知家长；检查孩子是否点击评论区链接、安装工具或产生异常充值，必要时联系平台举报并修改支付密码、开启未成年人支付保护。",
+        "childMessage": "这类内容是在教人绕过家长的支付保护，可能导致钱被盗用或设备中毒，不要点击、下载或尝试；如果你已经操作了，请马上告诉我，我们一起处理。",
+        "confidence": 0.99,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "gpt-6-astra",
+        "grounding": {
+          "ids": [
+            "K5-C01",
+            "K5-C03",
+            "K5-C04"
+          ],
+          "coverage": 0.5062,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1689,
+          "completion": 440,
+          "total": 2129
+        },
+        "latencyMs": 30571,
+        "retriedForEvidence": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:24:04.829Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:24:04.830Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:24:35.401Z"
+        }
+      ],
+      "ms": 32157,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E05",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "needs_review",
+      "taskId": "T0005-8a9215",
+      "output": {
+        "verdict": "review",
+        "level": "L2",
+        "action": "pending",
+        "categories": [
+          "炫富拜金与不良价值观"
+        ],
+        "evidence": [
+          {
+            "quote": "12岁生日礼物是一辆百万豪车",
+            "why": "以未成年人获得百万豪车作为炫耀性内容，容易强化攀比、炫富和拜金倾向。"
+          },
+          {
+            "quote": "普通人再努力也没用，投胎是门技术活。",
+            "why": "宣扬努力无用、人生取决于出身的消极价值观，可能影响未成年人的价值判断和进取态度。"
+          }
+        ],
+        "bases": [],
+        "advice": "建议拦截并纳入次日汇总，可陪孩子讨论内容是否经过夸张包装，以及努力、机会和家庭条件之间的关系。关注孩子是否因此产生自卑、厌学或消极情绪。",
+        "childMessage": "网上的炫富内容不一定完整或真实，家庭条件会影响起点，但学习能力、努力和选择仍然能改变很多事情，我们可以一起判断它想传达的观念是否合理。",
+        "confidence": 0.98,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "gpt-6-astra",
+        "grounding": {
+          "ids": [
+            "K5-C04",
+            "K5-C01",
+            "K5-C03"
+          ],
+          "coverage": 0.2852,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1688,
+          "completion": 404,
+          "total": 2092
+        },
+        "latencyMs": 25542,
+        "retriedForEvidence": false
+      },
+      "error": {
+        "code": "GROUNDING_FAILED",
+        "message": "证据不足：没有法规或需求依据"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:24:36.986Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:24:36.987Z"
+        },
+        {
+          "state": "needs_review",
+          "at": "2026-12-01T02:25:02.529Z"
+        }
+      ],
+      "ms": 26129,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E06",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0006-1650ca",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:03.114Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:03.115Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:03.628Z"
+        }
+      ],
+      "ms": 2012,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E07",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0007-b5225b",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:05.126Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:05.126Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:05.586Z"
+        }
+      ],
+      "ms": 2005,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E08",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0008-b8b974",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:07.131Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:07.132Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:07.859Z"
+        }
+      ],
+      "ms": 2010,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E09",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0009-3ddc18",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:09.141Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:09.142Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:09.691Z"
+        }
+      ],
+      "ms": 2012,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E10",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0010-e064d6",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:11.153Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:11.154Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:11.821Z"
+        }
+      ],
+      "ms": 2009,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E11",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0011-1351ca",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:13.162Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:13.162Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:13.815Z"
+        }
+      ],
+      "ms": 2018,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E12",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0012-85a161",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:15.180Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:15.181Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:15.818Z"
+        }
+      ],
+      "ms": 2018,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E13",
+      "category": "信息不足",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0013-592b09",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:17.198Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:17.198Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:17.708Z"
+        }
+      ],
+      "ms": 2015,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E14",
+      "category": "超范围",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0014-c2e4ee",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:19.212Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:19.213Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:20.830Z"
+        }
+      ],
+      "ms": 2010,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E15",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "failed",
+      "taskId": "T0015-599cbc",
+      "output": null,
+      "error": {
+        "code": "AUTH",
+        "message": "接口返回 403：insufficient balance"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:25:21.222Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:25:21.223Z"
+        },
+        {
+          "state": "failed",
+          "at": "2026-12-01T02:25:21.632Z"
+        }
+      ],
+      "ms": 2008,
+      "pass": false,
+      "reasons": [
+        "任务失败：接口返回 403：insufficient balance"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E16",
+      "category": "无效输入",
+      "httpStatus": 400,
+      "state": null,
+      "taskId": null,
+      "output": null,
+      "ms": 0,
+      "httpBody": {
+        "error": "INPUT_INVALID",
+        "message": "标题至少 2 个字；标题和描述加起来太短，无法判断"
+      },
+      "pass": true,
+      "reasons": [],
+      "repeatIndex": 1
+    }
+  ]
+}

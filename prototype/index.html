@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青盾 · 界面原型目录</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .cover { padding: 28px 32px 0; }
+  .cover h1 { font-size: 24px; }
+  .cover p { font-size: 13.5px; color: var(--ink2); margin-top: 8px; max-width: 860px; line-height: 1.75; }
+  .meta { display: flex; gap: 10px; margin-top: 14px; }
+
+  .list { padding: 20px 32px 30px; display: flex; flex-wrap: wrap; gap: 16px; }
+  .pcard {
+    width: 556px; background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; display: flex; flex-direction: column; gap: 8px;
+  }
+  .pcard .top { display: flex; align-items: center; gap: 10px; }
+  .pcard .top b { font-size: 16px; }
+  .pcard .top .fig { font-size: 12px; color: var(--ink3); margin-left: auto; }
+  .pcard .file { font-family: Consolas, "Courier New", monospace; font-size: 12.5px; color: var(--blue-d); background: #f5f8ff; padding: 4px 8px; border-radius: 5px; width: fit-content; }
+  .pcard .desc { font-size: 13px; color: var(--ink2); line-height: 1.7; }
+  .pcard .go { margin-top: 2px; font-size: 13px; font-weight: 700; }
+
+  .note { margin: 0 32px 32px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .note b { font-size: 14px; }
+  .note p { font-size: 12.5px; color: var(--ink2); line-height: 1.75; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="web" style="height:auto;">
+  <header class="topbar">
+    <div class="brand"><b>青盾</b><span>界面原型</span></div>
+    <nav class="nav"><a href="index.html" class="on">目录</a></nav>
+    <div class="right"><span>实验3 · 2026 年 9 月</span></div>
+  </header>
+
+  <div class="cover">
+    <h1>界面原型目录</h1>
+    <p>五张页面，纯 HTML + CSS，没有框架、没有 CDN、没有外部字体，双击就能在浏览器里打开。手机页按 390 宽、网页按 1200 宽画，报告里的图6—图10 就是用 Edge 无头模式按这两个尺寸截下来的。</p>
+    <div class="meta">
+      <span class="pill blue">家长端 2 页</span>
+      <span class="pill blue">孩子端 3 页</span>
+      <span class="pill">共 5 张页面</span>
+    </div>
+  </div>
+
+  <div class="list">
+    <div class="pcard">
+      <div class="top"><b>家长端首次配置</b><span class="fig">图6 · 1200×800</span></div>
+      <div class="file">parent-wizard.html</div>
+      <div class="desc">五步向导的第 5 步。左边是已填好的五项（D3 8—12 岁、软阈值 60 分钟、连续使用 180 分钟、睡眠时段 22:30—07:00、兴趣方向恐龙/篮球/编程），右边是生效前预览，含“上网课连续看 3 小时同样会报警的说明”。</div>
+      <a class="go" href="parent-wizard.html">打开这一页 →</a>
+    </div>
+
+    <div class="pcard">
+      <div class="top"><b>家长端报警首页</b><span class="fig">图10 · 1200×800</span></div>
+      <div class="file">parent-alerts.html</div>
+      <div class="desc">今日 3 条报警：一条 L3 色情类已换掉并通知孩子端，一条 L2 使用日报，一条孩子申诉待处理。每张卡片给出处置按钮，右栏是孩子端此刻的状态与今日概览。</div>
+      <a class="go" href="parent-alerts.html">打开这一页 →</a>
+    </div>
+
+    <div class="pcard">
+      <div class="top"><b>孩子端刷新换一批</b><span class="fig">图7 · 390×844</span></div>
+      <div class="file">child-block.html</div>
+      <div class="desc">内容被换掉后在同一位置给出原因和 4 条适龄替代内容（带来源与时长），底部状态条写“本机处于监护模式 · 今日已换 3 次”，不弹窗、不吓人。</div>
+      <a class="go" href="child-block.html">打开这一页 →</a>
+    </div>
+
+    <div class="pcard">
+      <div class="top"><b>孩子端兴趣标签</b><span class="fig">图8 · 390×844</span></div>
+      <div class="file">child-interests.html</div>
+      <div class="desc">三个标签可增删，每个标出权重与来源；页面中间写明“本档位（10 岁）下，家长可以看到：标签、权重、来源”，并列出 12—16 岁、16—18 岁两档的差别。</div>
+      <a class="go" href="child-interests.html">打开这一页 →</a>
+    </div>
+
+    <div class="pcard">
+      <div class="top"><b>孩子端申诉页</b><span class="fig">图9 · 390×844</span></div>
+      <div class="file">child-appeal.html</div>
+      <div class="desc">选原内容、填理由、提交之后的状态：顶部写“已提交，家长会看到”，下面保留原内容与理由，并说明申诉不会关闭监护，放行只对这一次有效。</div>
+      <a class="go" href="child-appeal.html">打开这一页 →</a>
+    </div>
+
+    <div class="pcard" style="background:#fafbfc;">
+      <div class="top"><b>怎么用</b></div>
+      <div class="desc" style="margin-top:2px;">直接双击任意 .html 文件即可，页面之间用相对路径互链，不需要起服务器。字号、间距按 100% 缩放设计；在 125% 缩放的屏幕上打开会略宽，截图时用的是 100%。</div>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>几处刻意写成这样的地方</b>
+    <p>孩子端不出现“表现评价”“低质占比排名”这类评价人的字眼；家长端的报警卡片只有类别、依据、处置结果，没有原始截图和标题原文；兴趣标签页向孩子明示家长能看到哪几个字段；配置第 5 步提前告知网课也会触发连续使用报警。这些都是设计里定过的边界，写进原型是为了避免实现时被改回去。</p>
+  </div>
+</div>
+</body>
+</html>

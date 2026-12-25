@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青盾 · 孩子端申诉页（已提交）</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .steps { display: flex; align-items: center; gap: 0; margin: 2px 0 14px; }
+  .st { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink3); }
+  .st i {
+    width: 18px; height: 18px; border-radius: 50%; border: 1px solid #cfd6e4; background: #fff;
+    display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 11px;
+  }
+  .st.ok i { background: var(--blue-w); border-color: #b9d3ff; color: var(--blue-d); }
+  .st.on { color: var(--ink); font-weight: 700; }
+  .st.on i { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .ln { flex: 1; height: 1px; background: var(--line); margin: 0 8px; }
+
+  .done { background: var(--green-w); border: 1px solid #cbe8d7; border-radius: 10px; padding: 14px; }
+  .done .ok { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; color: #14663c; }
+  .done .ok span {
+    width: 22px; height: 22px; border-radius: 50%; background: #1a7f4b; color: #fff;
+    display: flex; align-items: center; justify-content: center; font-size: 14px;
+  }
+  .done p { font-size: 12.5px; color: #2c6b4a; margin-top: 6px; line-height: 1.6; }
+
+  .blk { margin-top: 12px; }
+  .blk .h { display: flex; align-items: baseline; gap: 8px; font-size: 12.5px; color: var(--ink3); margin-bottom: 6px; }
+  .blk .h b { font-size: 13px; color: var(--ink); }
+  .orig { font-size: 14px; font-weight: 700; }
+  .orig-meta { font-size: 12px; color: var(--ink3); margin-top: 4px; line-height: 1.6; }
+  .reason {
+    background: #fafbfc; border-radius: 8px; padding: 10px 12px;
+    font-size: 13px; line-height: 1.65; color: var(--ink2);
+  }
+  .reason .cnt { display: block; text-align: right; font-size: 11px; color: var(--ink3); margin-top: 4px; }
+  .keep { margin-top: 12px; background: var(--amber-w); border-radius: 8px; padding: 10px 12px; font-size: 12px; color: #7a5514; line-height: 1.65; }
+  .keep b { color: #6b4500; }
+
+  .tl { margin-top: 14px; border-left: 2px solid var(--line); padding-left: 12px; }
+  .tl div { font-size: 12px; color: var(--ink3); padding: 3px 0; position: relative; }
+  .tl div::before {
+    content: ""; position: absolute; left: -17px; top: 10px; width: 7px; height: 7px;
+    border-radius: 50%; background: #cfd6e4;
+  }
+  .tl div.on { color: var(--ink2); }
+  .tl div.on::before { background: var(--blue); }
+
+  .actions { margin-top: 14px; }
+  .actions .primary {
+    display: block; text-align: center; background: var(--blue); color: #fff;
+    border-radius: 8px; padding: 11px 0; font-size: 14px; font-weight: 700;
+  }
+  .actions .ghost {
+    display: block; text-align: center; margin-top: 8px; font-size: 12.5px; color: var(--ink3);
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="statusbar"><span>20:16</span><span>5G&nbsp;&nbsp;81%</span></div>
+
+  <header class="appbar">
+    <span class="back">‹</span>
+    <span class="title">申请确认</span>
+    <span class="right">编号 A-0918-03</span>
+  </header>
+
+  <div class="scroll">
+    <div class="steps">
+      <div class="st ok"><i>1</i><span>选原内容</span></div>
+      <div class="ln"></div>
+      <div class="st ok"><i>2</i><span>填理由</span></div>
+      <div class="ln"></div>
+      <div class="st on"><i>3</i><span>已提交</span></div>
+    </div>
+
+    <div class="done">
+      <div class="ok"><span>✓</span>已提交，家长会看到</div>
+      <p>家长处理后会在消息里回复你，今天 21:00 之前一般会有结果。这一条在处理期间不会反复弹给你。</p>
+    </div>
+
+    <div class="blk">
+      <div class="h"><b>原内容</b><span>第 1 步选的</span></div>
+      <div class="mcard">
+        <div class="orig">恐怖游戏解说 · 第 12 期</div>
+        <div class="orig-meta">抖音 · 推荐流 · 20:11 被换掉<br>本机判定：画面含惊吓镜头，D3 档（8—12 岁）不建议</div>
+      </div>
+    </div>
+
+    <div class="blk">
+      <div class="h"><b>你写的理由</b><span>第 2 步填的</span></div>
+      <div class="reason">
+        这是我们班同学都在看的游戏解说，没有血腥画面，我想看完这一期。
+        <span class="cnt">32 / 200 字</span>
+      </div>
+    </div>
+
+    <div class="keep">
+      <b>申诉不会关闭监护。</b>家长可以放行这一条，也可以维持现在的设置。放行只对这一次有效，不会把同类内容加进白名单。
+    </div>
+
+    <div class="tl">
+      <div class="on">20:16 已提交，进入家长待处理队列</div>
+      <div>等待家长处理，超过 24 小时按维持处理</div>
+      <div>结果推送到“消息”，也在本页显示</div>
+    </div>
+
+    <div class="actions">
+      <a class="primary" href="child-block.html">返回继续刷</a>
+      <a class="ghost" href="#">撤回这条申诉</a>
+    </div>
+  </div>
+
+  <nav class="tabbar">
+    <div>首页</div>
+    <div class="on">推荐</div>
+    <div>消息</div>
+    <div>我</div>
+  </nav>
+</div>
+</body>
+</html>

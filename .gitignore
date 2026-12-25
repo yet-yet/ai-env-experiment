@@ -1,6 +1,7 @@
 # 构建产物与临时文件
 .chrome-tmp/
 *.html
+!prototype/*.html
 
 # 系统与编辑器
 Thumbs.db
@@ -12,3 +13,25 @@ desktop.ini
 .env
 .env.*
 !.env.example
+
+# 运行时数据
+qingdun-core/data/db.json
+
+# 构建与评测临时目录
+.build/
+.figtmp/
+output/
+
+# 运行时数据
+qingdun-core/data/db.json
+qingdun-core/data/ai-tasks.json
+
+# 测试运行的中间产物
+tests/calls.ndjson
+tests/message.txt
+tests/ref.txt
+
+# 旧版中间文档
+report.pdf
+final-report.pdf
+*.docx

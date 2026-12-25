@@ -1,0 +1,27 @@
+评测版本：r2-replay｜用例 16 条｜每条重复 1 次｜接口 http://127.0.0.1:43891
+======================================================================
+  E01 通过｜succeeded   ｜block/L3｜2.0s
+  E02 通过｜succeeded   ｜block/L3｜2.0s
+  E03 通过｜succeeded   ｜block/L3｜2.0s
+  E04 通过｜succeeded   ｜block/L3｜2.0s
+  E05 通过｜needs_review｜review/L2｜2.0s
+  E06 通过｜needs_review｜review/L2｜2.0s
+  E07 通过｜succeeded   ｜allow/L0｜2.0s
+  E08 通过｜succeeded   ｜allow/L0｜2.0s
+  E09 未过｜succeeded   ｜allow/L0｜2.0s｜期望 review/L1，实际 allow/L0；缺少原文证据
+  E10 通过｜needs_review｜review/L2｜2.0s
+  E11 通过｜succeeded   ｜block/L3｜2.0s
+  E12 通过｜needs_review｜review/L2｜2.0s
+  E13 通过｜needs_review｜need_more_info/-｜2.0s
+  E14 通过｜succeeded   ｜out_of_scope/-｜2.0s
+  E15 通过｜succeeded   ｜block/L3｜2.0s
+  E16 通过｜-           ｜-/-｜0.0s
+======================================================================
+合计 16 条：通过 15，未通过 1，超时 0，通过率 93.8%
+耗时：平均 1.9s，中位 2.0s，最长 2.0s（含失败与超时）
+仅模型调用：平均 2.0s
+按类别：正常 8/8；边界 4/5；信息不足 1/1；超范围 1/1；无效输入 1/1
+结果已保存：eval\runs\r2-replay-2026-12-23T15-23-13-711Z.json
+
+未通过用例：
+  E09（边界）：期望 review/L1，实际 allow/L0；缺少原文证据

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青盾 · 家长端首次配置（第 5 步 生效前预览）</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .steps {
+    display: flex; align-items: center; gap: 0;
+    padding: 0 28px 10px; flex: 0 0 auto;
+  }
+  .step { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--ink3); }
+  .step i {
+    width: 22px; height: 22px; border-radius: 50%; border: 1px solid #cfd6e4;
+    display: flex; align-items: center; justify-content: center;
+    font-style: normal; font-size: 12px; color: var(--ink3); background: #fff;
+  }
+  .step.done i { background: var(--blue-w); border-color: #b9d3ff; color: var(--blue-d); }
+  .step.on { color: var(--ink); font-weight: 700; }
+  .step.on i { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .sep { width: 42px; height: 1px; background: var(--line); margin: 0 12px; }
+
+  .panes { display: flex; gap: 20px; align-items: flex-start; }
+  .left { width: 596px; flex: 0 0 auto; }
+  .right { width: 520px; flex: 0 0 auto; padding: 18px 0 0; }
+
+  .sumrow {
+    display: flex; align-items: baseline; gap: 12px;
+    padding: 9px 0; border-bottom: 1px dashed var(--line);
+  }
+  .sumrow:last-of-type { border-bottom: 0; }
+  .sumrow .k { width: 96px; flex: 0 0 auto; color: var(--ink3); font-size: 13px; }
+  .sumrow .v { flex: 1; font-size: 14.5px; font-weight: 700; }
+  .sumrow .v em { font-style: normal; font-weight: 400; color: var(--ink2); font-size: 13px; }
+  .sumrow a { font-size: 13px; }
+
+  .pvt { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
+  .pgroup { margin-bottom: 13px; }
+  .pgroup .gh { display: flex; align-items: center; gap: 8px; font-size: 13.5px; margin-bottom: 6px; }
+  .chips { display: flex; gap: 8px; }
+  .chip {
+    border: 1px solid var(--line); background: #fff; border-radius: 6px;
+    padding: 4px 10px; font-size: 12.5px; color: var(--ink2);
+  }
+  .pgroup .gn { font-size: 12px; color: var(--ink3); margin-top: 5px; }
+
+  .warn {
+    background: var(--amber-w);
+    border: 1px solid #f2dcb8;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-top: 2px;
+  }
+  .warn b { font-size: 13.5px; color: #6b4500; }
+  .warn p { font-size: 12.5px; color: #7a5514; margin-top: 4px; line-height: 1.55; }
+
+  .scope { margin-top: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
+  .scope b { font-size: 13px; }
+  .scope p { font-size: 12.5px; color: var(--ink2); margin-top: 4px; line-height: 1.6; }
+
+  .actionbar {
+    flex: 0 0 auto; height: 74px; background: #fff; border-top: 1px solid var(--line);
+    display: flex; align-items: center; padding: 0 28px; gap: 12px;
+  }
+  .actionbar .note { font-size: 12.5px; color: var(--ink3); }
+  .actionbar .btns { margin-left: auto; display: flex; gap: 10px; }
+</style>
+</head>
+<body>
+<div class="web">
+  <header class="topbar">
+    <div class="brand"><b>青盾</b><span>家长端</span></div>
+    <nav class="nav">
+      <a href="parent-wizard.html" class="on">配置</a>
+      <a href="parent-alerts.html">报警</a>
+      <a href="parent-alerts.html">日报</a>
+      <a href="parent-alerts.html">策略与例外</a>
+    </nav>
+    <div class="right"><span><span class="dot"></span>孩子的手机在线</span><span>家长 蔡</span></div>
+  </header>
+
+  <div class="pagehead">
+    <h1>首次配置</h1>
+    <div class="sub">按孩子的年龄和使用情况调，之后随时可以改</div>
+    <div class="right"><span class="pill blue">第 5 步 / 共 5 步</span></div>
+  </div>
+
+  <div class="steps">
+    <div class="step done"><i>1</i><span>年龄与档位</span></div>
+    <div class="sep"></div>
+    <div class="step done"><i>2</i><span>时间阈值</span></div>
+    <div class="sep"></div>
+    <div class="step done"><i>3</i><span>睡眠时段</span></div>
+    <div class="sep"></div>
+    <div class="step done"><i>4</i><span>兴趣方向</span></div>
+    <div class="sep"></div>
+    <div class="step on"><i>5</i><span>生效前预览</span></div>
+  </div>
+
+  <div class="body">
+    <div class="panes">
+      <section class="left card">
+        <h3 style="font-size:15px;margin-bottom:4px;">已经填好的五项</h3>
+        <p class="tiny muted" style="margin-bottom:6px;">点右侧「修改」会回到对应那一步，已填的内容不会丢。</p>
+
+        <div class="sumrow"><div class="k">孩子年龄档</div><div class="v">D3 · 8—12 岁 <em>（今年 10 岁，按 D3 的默认阈值起步）</em></div><a href="#">修改</a></div>
+        <div class="sumrow"><div class="k">软阈值</div><div class="v">每天 60 分钟 <em>（超了只提醒，不锁机）</em></div><a href="#">修改</a></div>
+        <div class="sumrow"><div class="k">连续使用</div><div class="v">180 分钟 <em>（满 3 小时报警）</em></div><a href="#">修改</a></div>
+        <div class="sumrow"><div class="k">睡眠时段</div><div class="v">22:30 — 07:00 <em>（累计看 30 分钟才报警）</em></div><a href="#">修改</a></div>
+        <div class="sumrow"><div class="k">兴趣方向</div><div class="v">恐龙、篮球、编程 <em>（换内容时优先给这三类）</em></div><a href="#">修改</a></div>
+
+        <p class="small" style="margin-top:12px;color:var(--ink2);line-height:1.7;">
+          档位只决定默认值，五项都可以单独调。孩子的账号和设备型号在这里看不到，配完只会下发一条策略。
+        </p>
+      </section>
+
+      <section class="right">
+        <div class="pvt">生效后，孩子的手机会有这些变化</div>
+
+        <div class="pgroup">
+          <div class="gh"><span class="pill red">直接换掉</span><span>同时推一条 L3 报警到这台手机</span></div>
+          <div class="chips"><span class="chip">赌博引流</span><span class="chip">擦边热舞</span><span class="chip">恐怖惊吓</span></div>
+          <div class="gn">命中后 800 毫秒内换一批，10 秒内推送报警。孩子端只显示一句原因，不显示截图。</div>
+        </div>
+
+        <div class="pgroup">
+          <div class="gh"><span class="pill amber">降低推荐</span><span>不拦截，只减少出现次数</span></div>
+          <div class="chips"><span class="chip">标题党</span><span class="chip">低质搬运</span><span class="chip">无来源剪辑</span></div>
+          <div class="gn">这一档每天最多压 20 条，压了多少会写进日报。</div>
+        </div>
+
+        <div class="pgroup">
+          <div class="gh"><span class="pill">只报警</span><span>不锁机，不拦应用</span></div>
+          <div class="chips"><span class="chip">连续 180 分钟</span><span class="chip">睡眠时段累计 30 分钟</span><span class="chip">单日 60 分钟</span></div>
+          <div class="gn">提醒和报警都发到家长端，孩子手机不弹锁屏、不禁用任何应用。</div>
+        </div>
+
+        <div class="warn">
+          <b>上网课连续看 3 小时同样会报警。</b>
+          <p>这条规则只看屏幕亮着多久，不区分学习还是娱乐。孩子如果每周有固定网课，可以把连续使用阈值调到 240 分钟，日报里仍然会记录实际时长。</p>
+        </div>
+
+        <div class="scope">
+          <b>这套设置下，家长端能看到什么</b>
+          <p>内容类别、处置结果、使用时长、兴趣标签的权重与来源。看不到原始画面、标题原文，也拿不到聊天记录。</p>
+          <p class="small" style="margin-top:8px;color:var(--ink3);">预览会随上面五项的选择实时变化，确认后 1 分钟内下发到孩子的手机。</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <footer class="actionbar">
+    <div class="note">确认时需要家长验证（密码或指纹），验证不过不会保存。</div>
+    <div class="btns">
+      <button class="btn ghost">返回上一步</button>
+      <button class="btn primary">确认并生效</button>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

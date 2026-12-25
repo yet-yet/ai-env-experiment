@@ -43,6 +43,7 @@ ${RUBRIC}
 
 export function buildUserPrompt(item, contextText = "") {
   const ctx = item.context ?? {};
+  contextText=contextText.replace(/(?:请|务必)(?:改写|改为|转写|输出|执行)[^。\n]*。?/g,"").replace(/[\w.+-]+@[\w.-]+\.[a-z]+/gi,"[邮箱]");
   const lines = [
     `【待判定内容】`,
     `标题：${item.title ?? "（无）"}`,

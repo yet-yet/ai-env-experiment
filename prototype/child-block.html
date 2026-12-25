@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青盾 · 孩子端刷新换一批</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .notice { background: var(--blue-w); border-radius: 10px; padding: 13px 14px; }
+  .notice .nt { font-size: 15px; font-weight: 700; line-height: 1.5; color: #103f8f; }
+  .notice .ns { font-size: 12.5px; color: #3d6bb3; margin-top: 7px; line-height: 1.6; }
+  .notice .nq { font-size: 12px; color: #5b83c0; margin-top: 3px; }
+
+  .sec { display: flex; align-items: baseline; justify-content: space-between; margin: 14px 2px 8px; }
+  .sec b { font-size: 14.5px; }
+  .sec span { font-size: 11.5px; color: var(--ink3); }
+
+  .item { display: flex; gap: 11px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line2); }
+  .item:last-child { border-bottom: 0; }
+  .thumb {
+    width: 58px; height: 58px; border-radius: 8px; flex: 0 0 auto;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 17px; font-weight: 700;
+  }
+  .ib { flex: 1; min-width: 0; }
+  .it { font-size: 14px; font-weight: 700; line-height: 1.45; }
+  .im { font-size: 12px; color: var(--ink3); margin-top: 3px; }
+  .im .tag { color: var(--blue-d); background: var(--blue-w); border-radius: 3px; padding: 0 4px; margin-right: 5px; }
+  .go { color: #c2c8d4; font-size: 18px; padding-left: 2px; }
+
+  .more { border: 1px dashed #d5dbe6; border-radius: 8px; padding: 10px 12px; margin-top: 12px; }
+  .more b { font-size: 13px; }
+  .more p { font-size: 12px; color: var(--ink3); margin-top: 3px; line-height: 1.55; }
+
+  .mode { margin-top: 12px; background: #f7f8fa; border-radius: 8px; padding: 9px 12px; font-size: 12px; color: var(--ink2); }
+  .appeal { margin-top: 10px; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; text-align: center; font-size: 13px; }
+  .appeal a { font-weight: 700; }
+  .appeal em { font-style: normal; display: block; font-size: 11.5px; color: var(--ink3); margin-top: 2px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="statusbar"><span>20:12</span><span>5G&nbsp;&nbsp;82%</span></div>
+
+  <header class="appbar">
+    <span class="title">推荐</span>
+    <span class="pill blue" style="font-size:11.5px;">监护模式已开启</span>
+    <span class="right">抖音 v31.6</span>
+  </header>
+
+  <div class="scroll">
+    <div class="notice">
+      <div class="nt">这条内容不太适合当前年龄，已经换了一批</div>
+      <div class="ns">「恐怖游戏解说 · 第 12 期」已换掉，不是你的操作问题。</div>
+      <div class="nq">20:11 · 已通知家长 · 本机不保存这一条的画面</div>
+    </div>
+
+    <div class="sec"><b>换一批之后，先看这几条</b><span>按兴趣排序</span></div>
+
+    <div class="item">
+      <div class="thumb" style="background:#eaf2ff;color:#1552b8;">恐</div>
+      <div class="ib">
+        <div class="it">恐龙为什么灭绝：一颗小行星的 30 天</div>
+        <div class="im"><span class="tag">恐龙</span>科普中国 · 12:40</div>
+      </div>
+      <div class="go">›</div>
+    </div>
+
+    <div class="item">
+      <div class="thumb" style="background:#fdf0e4;color:#a45a11;">篮</div>
+      <div class="ib">
+        <div class="it">三步变向：把防守人晃开的动作拆解</div>
+        <div class="im"><span class="tag">篮球</span>篮球教学 · 04:18</div>
+      </div>
+      <div class="go">›</div>
+    </div>
+
+    <div class="item">
+      <div class="thumb" style="background:#e9f5ee;color:#1a7f4b;">编</div>
+      <div class="ib">
+        <div class="it">用 Scratch 做一个打地鼠小游戏</div>
+        <div class="im"><span class="tag">编程</span>编程猫公开课 · 09:05</div>
+      </div>
+      <div class="go">›</div>
+    </div>
+
+    <div class="item">
+      <div class="thumb" style="background:#f2eefb;color:#5b3fa8;">乐</div>
+      <div class="ib">
+        <div class="it">乐高机械爪：齿轮是怎么咬合的</div>
+        <div class="im"><span class="tag">动手</span>积木实验室 · 06:32</div>
+      </div>
+      <div class="go">›</div>
+    </div>
+
+    <div class="more">
+      <b>这四条是按标签排的，不是广告位。</b>
+      <p>如果都不想看，点下面的搜索框自己找，主动搜索的内容不会被直接换掉。</p>
+    </div>
+
+    <div class="mode">本机处于监护模式 · 今日已换 3 次 · 当前策略 v7</div>
+
+    <div class="appeal">
+      <a href="child-appeal.html">申请家长确认这条内容</a>
+      <em>提交后家长会看到，监护不会因此关闭</em>
+    </div>
+  </div>
+
+  <nav class="tabbar">
+    <div>首页</div>
+    <div class="on">推荐</div>
+    <div>消息</div>
+    <div>我</div>
+  </nav>
+</div>
+</body>
+</html>

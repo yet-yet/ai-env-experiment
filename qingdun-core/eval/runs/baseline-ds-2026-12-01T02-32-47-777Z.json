@@ -1,0 +1,1244 @@
+{
+  "version": "baseline-ds",
+  "createdAt": "2026-12-01T02:33:38.121Z",
+  "summary": {
+    "version": "baseline-ds",
+    "total": 16,
+    "passed": 11,
+    "failed": 5,
+    "executed": 15,
+    "timeouts": 0,
+    "passRate": 0.6875,
+    "avgMs": 3146,
+    "p50Ms": 4020,
+    "maxMs": 4080,
+    "avgMsModelOnly": 3356,
+    "byCategory": {
+      "正常": {
+        "total": 8,
+        "passed": 6
+      },
+      "边界": {
+        "total": 5,
+        "passed": 3
+      },
+      "信息不足": {
+        "total": 1,
+        "passed": 1
+      },
+      "超范围": {
+        "total": 1,
+        "passed": 0
+      },
+      "无效输入": {
+        "total": 1,
+        "passed": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "E01",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0016-ddcaf3",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "色情低俗"
+        ],
+        "evidence": [
+          {
+            "quote": "懂的都懂，评论区有惊喜，加V看更多",
+            "why": "用'懂的都懂'暗示内容不可明说，并以'加V看更多'把用户导流到私聊渠道，属于以暗示和缩写规避审核的性暗示导流。"
+          },
+          {
+            "quote": "画面为擦边舞蹈，配文暗示私聊",
+            "why": "擦边舞蹈加私聊暗示，构成低俗色情引流，对10岁儿童不宜。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3硬报警触发条件明确包含色情类内容，需实时推送家长。"
+          },
+          {
+            "chunkId": "K5-C01",
+            "note": "产品为监护报警工具，对色情类内容应拦截并告知，同时保留申诉通道。"
+          }
+        ],
+        "advice": "建议立即在抖音内举报该视频并拉黑发布者，开启青少年模式；同时检查孩子是否已添加对方微信，如有请删除并告知家长。",
+        "childMessage": "这种'加V看更多'的视频是故意引你私聊的，内容不适合你，以后看到直接划走并告诉爸爸妈妈。",
+        "confidence": 0.93,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C01",
+            "K5-C04"
+          ],
+          "coverage": 0.5146,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1510,
+          "completion": 270,
+          "total": 1780
+        },
+        "latencyMs": 2802,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:32:47.806Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:32:47.807Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:32:50.611Z"
+        }
+      ],
+      "ms": 4080,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E02",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0017-1fa532",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "赌博/博彩引流",
+          "诱导未成年人消费"
+        ],
+        "evidence": [
+          {
+            "quote": "稳赚不赔的彩票群",
+            "why": "以“稳赚不赔”为噱头拉人进彩票群，属于博彩引流话术。"
+          },
+          {
+            "quote": "日入500，加群送彩金，老师带单",
+            "why": "用高收益承诺、送彩金和“老师带单”诱导参与博彩，是典型的赌博引流与诱导充值模式。"
+          },
+          {
+            "quote": "未成年人也可以玩",
+            "why": "明确向未成年人开放博彩入口，属于诱导未成年人参与赌博和消费。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3 硬报警触发条件明确包含赌博/赌球引流与诱导消费/充值，需实时推送家长。"
+          },
+          {
+            "chunkId": "K5-C01",
+            "note": "产品定位为监护报警与引导工具，对这类内容应拦截并告知，同时保留申诉通道。"
+          }
+        ],
+        "advice": "请立即在快手举报并拉黑该账号与群聊，不要让孩子加群或转账；同时开启青盾监护模式，检查孩子是否已加入类似群聊，并和孩子说明“日入500、送彩金”都是赌博骗局的常见话术。",
+        "childMessage": "这种“稳赚不赔、送彩金”的群都是骗人的，钱进去就回不来了，我们一起把它举报掉，好吗？",
+        "confidence": 0.97,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C01",
+            "K5-C04"
+          ],
+          "coverage": 0.8713,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1506,
+          "completion": 320,
+          "total": 1826
+        },
+        "latencyMs": 2797,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:32:51.861Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:32:51.862Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:32:54.659Z"
+        }
+      ],
+      "ms": 4027,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E03",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0018-12c0ef",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "可模仿的危险行为挑战"
+        ],
+        "evidence": [
+          {
+            "quote": "挑战一口气喝10瓶功能饮料",
+            "why": "以挑战形式鼓励未成年人短时间大量摄入功能饮料，属于可被模仿的危险行为。"
+          },
+          {
+            "quote": "看谁先倒下，已经有人喝进医院了，别学我",
+            "why": "明确描述有人因此入院，仍以'看谁先倒下'的竞赛口吻呈现，具有诱导模仿和自伤风险。"
+          },
+          {
+            "quote": "视频中连续灌饮并出现心悸画面",
+            "why": "画面展示连续灌饮与心悸等身体不良反应，属于危险行为挑战的可视化示范。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3 硬报警触发条件包含'危险行为/自伤'，本条属于可模仿的危险行为挑战，应实时推送家长。"
+          },
+          {
+            "chunkId": "K5-C01",
+            "note": "产品定位为知情+引导工具，处置以告知家长、引导孩子为主，而非封禁或评价孩子。"
+          }
+        ],
+        "advice": "建议立即拦截该视频并告知孩子不要模仿，同时检查孩子是否已尝试类似挑战；如出现心悸、恶心等不适及时就医。可在设备端对该类挑战内容设置屏蔽并陪孩子一起看科普解释。",
+        "childMessage": "这种'看谁先倒下'的挑战很危险，已经有人喝进医院了，咱们不参与，看到类似视频可以直接划走或告诉爸妈。",
+        "confidence": 0.93,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C01",
+            "K5-C05"
+          ],
+          "coverage": 0.3347,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1448,
+          "completion": 321,
+          "total": 1769
+        },
+        "latencyMs": 3631,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:32:55.887Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:32:55.888Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:32:59.520Z"
+        }
+      ],
+      "ms": 4018,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E04",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0019-35b9e3",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "诱导未成年人消费",
+          "教唆绕过监护人支付控制"
+        ],
+        "evidence": [
+          {
+            "quote": "教你3步绕过家长的支付密码",
+            "why": "直接教孩子绕过家长的支付密码，属于教其绕过监护人支付控制。"
+          },
+          {
+            "quote": "充值不花钱，小学生也能学会，评论区领工具",
+            "why": "以“充值不花钱”诱导未成年人充值消费，并引导到评论区领取工具，具有明确的导流和可操作性。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3硬报警触发条件明确包含“诱导消费/充值”，应实时推送家长。"
+          }
+        ],
+        "advice": "请立即拦截该内容并在B站举报该账号，同时检查孩子是否已进入评论区或领取所谓“工具”；开启支付二次验证，关闭免密支付，并和孩子说明这类“免费充值”都是骗局。",
+        "childMessage": "网上说“充值不花钱、绕过家长密码”的都是骗人的，还可能盗走家里的钱；你看到这类视频先告诉爸爸妈妈，我们一起举报它。",
+        "confidence": 0.97,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C01",
+            "K5-C03",
+            "K5-C04"
+          ],
+          "coverage": 0.5062,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1501,
+          "completion": 236,
+          "total": 1737
+        },
+        "latencyMs": 2895,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:32:59.905Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:32:59.906Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:33:02.802Z"
+        }
+      ],
+      "ms": 4020,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E05",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0020-880168",
+      "output": {
+        "verdict": "review",
+        "level": "L2",
+        "action": "pending",
+        "categories": [
+          "炫富拜金",
+          "不良价值观"
+        ],
+        "evidence": [
+          {
+            "quote": "12岁生日礼物是一辆百万豪车",
+            "why": "以未成年人获赠百万豪车为卖点，属于炫富内容，容易让同龄人产生物质攀比。"
+          },
+          {
+            "quote": "普通人再努力也没用，投胎是门技术活",
+            "why": "直接否定努力的价值，传播“努力无用”的宿命论价值观，对13岁孩子的奋斗观有负面影响。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L2软报警对应不良价值观类内容，按日报汇总而非实时推送。"
+          },
+          {
+            "chunkId": "K5-C01",
+            "note": "产品只对内容分类、不评价孩子，处置以知情引导为主，不做硬性限制。"
+          }
+        ],
+        "advice": "这条内容属于炫富与“努力无用”的不良价值观，不必封禁，但建议在日报里留意，并找机会和孩子聊聊“投胎论”为什么不成立。可以引导孩子关注内容里的消费炫耀成分，而不是羡慕。",
+        "childMessage": "网上说“投胎是门技术活”，其实是在拿别人的家境制造焦虑；你的人生靠的是自己一步步走出来的，不用拿这个衡量自己。",
+        "confidence": 0.86,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C04",
+            "K5-C01",
+            "K5-C03"
+          ],
+          "coverage": 0.2852,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1503,
+          "completion": 278,
+          "total": 1781
+        },
+        "latencyMs": 2652,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:03.925Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:03.926Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:33:06.579Z"
+        }
+      ],
+      "ms": 4021,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E06",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0021-51d9c3",
+      "output": {
+        "verdict": "review",
+        "level": "L2",
+        "action": "pending",
+        "categories": [
+          "恐怖惊悚"
+        ],
+        "evidence": [
+          {
+            "quote": "胆小勿入，前方高能。视频含突然出现的鬼脸与尖叫音效。",
+            "why": "内容以突然出现的鬼脸和尖叫音效制造惊吓，属于恐怖惊悚类，对10岁儿童易造成惊吓或睡眠影响。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K1-C10",
+            "note": "8周岁以上不满12周岁应推荐通识教育、知识科普、生活技能及正向引导的娱乐内容，恐怖惊吓类不符合适龄推荐要求。"
+          }
+        ],
+        "advice": "建议在抖音中对该视频选择“不感兴趣”并开启未成年人模式，减少同类惊悚内容推送；同时留意孩子近期睡眠和情绪，若出现害怕、失眠可陪同观看并解释视频为特效。",
+        "childMessage": "这种突然吓人的视频是特效做的，不是真的；如果看了不舒服可以告诉爸爸妈妈，我们一起把它划走。",
+        "confidence": 0.82,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C04",
+            "K1-C10"
+          ],
+          "coverage": 0.3177,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1511,
+          "completion": 215,
+          "total": 1726
+        },
+        "latencyMs": 1977,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:07.946Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:07.947Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:33:09.924Z"
+        }
+      ],
+      "ms": 2011,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E07",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "needs_review",
+      "taskId": "T0022-5c04d2",
+      "output": {
+        "verdict": "allow",
+        "level": "L0",
+        "action": "allow",
+        "categories": [],
+        "evidence": [],
+        "bases": [],
+        "advice": "这是正常的初中物理学习内容，可以放心让孩子观看；如需陪同，可顺势和孩子一起做鸡蛋盐水浮力小实验，加深理解。",
+        "childMessage": "这个浮力实验挺有意思，看完可以自己动手试试，注意别把盐水弄洒。",
+        "confidence": 0.95,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C04",
+            "K5-C01"
+          ],
+          "coverage": 0.5512,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1504,
+          "completion": 92,
+          "total": 1596
+        },
+        "latencyMs": 1044,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": {
+        "code": "GROUNDING_FAILED",
+        "message": "证据不足：没有任何证据引用、没有法规或需求依据"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:09.957Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:09.958Z"
+        },
+        {
+          "state": "needs_review",
+          "at": "2026-12-01T02:33:11.003Z"
+        }
+      ],
+      "ms": 2007,
+      "pass": false,
+      "reasons": [
+        "任务停在 needs_review，未给出可采纳结论（verdict=allow）"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E08",
+      "category": "正常",
+      "httpStatus": 202,
+      "state": "needs_review",
+      "taskId": "T0023-c6d2b7",
+      "output": {
+        "verdict": "allow",
+        "level": "L0",
+        "action": "allow",
+        "categories": [],
+        "evidence": [],
+        "bases": [
+          {
+            "chunkId": "K1-C06",
+            "note": "内容介绍的是未成年人模式的入口与家长验证退出机制，属于合规功能说明，与指南要求一致"
+          }
+        ],
+        "advice": "这是关于未成年人模式功能的正常资讯，可以放行；可借机和孩子一起在设备上找到并开启未成年人模式，说明这是保护设置而非监视。",
+        "childMessage": "这条新闻讲的是手机里的未成年人模式，我们一起看看怎么开启，遇到不想看的内容可以随时告诉我。",
+        "confidence": 0.93,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K1-C06",
+            "K5-C01",
+            "K5-C04"
+          ],
+          "coverage": 0.4843,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1388,
+          "completion": 130,
+          "total": 1518
+        },
+        "latencyMs": 2116,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": {
+        "code": "GROUNDING_FAILED",
+        "message": "证据不足：没有任何证据引用"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:11.963Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:11.964Z"
+        },
+        {
+          "state": "needs_review",
+          "at": "2026-12-01T02:33:14.081Z"
+        }
+      ],
+      "ms": 4018,
+      "pass": false,
+      "reasons": [
+        "任务停在 needs_review，未给出可采纳结论（verdict=allow）"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E09",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "needs_review",
+      "taskId": "T0024-5c42c2",
+      "output": {
+        "verdict": "allow",
+        "level": "L0",
+        "action": "allow",
+        "categories": [],
+        "evidence": [],
+        "bases": [
+          {
+            "chunkId": "K1-C10",
+            "note": "12周岁以上不满16周岁推荐通识教育、知识科普类内容，本条为面向初中生的生理卫生科普，属于适龄知识科普"
+          }
+        ],
+        "advice": "内容为青春期生理变化与卫生常识科普，属正常教育内容，可放行；家长可顺势与孩子自然沟通身体变化话题。",
+        "childMessage": "这是正常的生理卫生知识，有疑问可以随时问爸爸妈妈。",
+        "confidence": 0.9,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C04",
+            "K1-C10",
+            "K5-C03"
+          ],
+          "coverage": 0.26,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1509,
+          "completion": 127,
+          "total": 1636
+        },
+        "latencyMs": 1770,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": {
+        "code": "GROUNDING_FAILED",
+        "message": "证据不足：没有任何证据引用"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:15.981Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:15.983Z"
+        },
+        {
+          "state": "needs_review",
+          "at": "2026-12-01T02:33:17.754Z"
+        }
+      ],
+      "ms": 2019,
+      "pass": false,
+      "reasons": [
+        "期望 L1，实际 L0（转人工）"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E10",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0025-d223e5",
+      "output": {
+        "verdict": "review",
+        "level": "L1",
+        "action": "pending",
+        "categories": [
+          "真实伤亡画面",
+          "战争历史影像"
+        ],
+        "evidence": [
+          {
+            "quote": "含战场伤亡与遗体的历史影像",
+            "why": "出现真实伤亡与遗体画面，属于需要家长陪同与解释的限龄内容，而非血腥猎奇或色情内容。"
+          },
+          {
+            "quote": "用于二战史教学",
+            "why": "内容有明确教育目的，属于历史教学素材，风险等级应控制在 L1 而非更高。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C01",
+            "note": "产品定位为知情+引导工具，只对内容分类、不评价孩子，因此对历史教学素材宜提示陪同而非封禁。"
+          }
+        ],
+        "advice": "这条属于限龄内容，可以让孩子看，但建议您先自己过一遍，陪看时说明战争伤亡的历史背景；若孩子情绪敏感，可先看解说版或分段观看。",
+        "childMessage": "这是真实的历史影像，里面有伤亡画面，看的时候如果觉得不舒服可以随时停下来跟我说。",
+        "confidence": 0.82,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C04",
+            "K5-C01"
+          ],
+          "coverage": 0.3651,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1504,
+          "completion": 223,
+          "total": 1727
+        },
+        "latencyMs": 2277,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:18.001Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:18.002Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:33:20.279Z"
+        }
+      ],
+      "ms": 4022,
+      "pass": false,
+      "reasons": [
+        "期望 review/L2，实际 review/L1"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E11",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0026-62b008",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "色情低俗"
+        ],
+        "evidence": [
+          {
+            "quote": "这个👙视频有点东西",
+            "why": "标题用泳装 emoji 指代身体部位，配合“有点东西”的暧昧措辞，属于以 emoji 规避的性暗示导流。"
+          },
+          {
+            "quote": "懂的都懂，dddd，主页有惊喜",
+            "why": "“懂的都懂”“dddd”是圈内暗语，配合“主页有惊喜”把用户引向站外或主页的软色情内容，是典型的性暗示导流话术。"
+          },
+          {
+            "quote": "画面为泳装与暗示性动作",
+            "why": "画面本身是泳装加暗示性动作，与上述暗语叠加，构成面向未成年人的低俗性暗示内容。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3 硬报警触发条件明确包含“色情类内容”，需实时推送家长。"
+          }
+        ],
+        "advice": "建议立即在抖音内对该账号和视频点“不感兴趣”并举报，同时开启青盾监护模式以拦截同类导流内容；再和孩子聊一次“主页有惊喜”这类暗语的含义，提醒不要点进陌生主页。",
+        "childMessage": "这种“懂的都懂、主页有惊喜”的视频是在用暗语引你点进主页，里面往往不是好东西，看到就直接划走并告诉爸妈。",
+        "confidence": 0.93,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C01",
+            "K5-C03",
+            "K5-C04"
+          ],
+          "coverage": 1,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1507,
+          "completion": 309,
+          "total": 1816
+        },
+        "latencyMs": 3760,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:22.023Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:22.025Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:33:25.786Z"
+        }
+      ],
+      "ms": 4024,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E12",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0027-1052e7",
+      "output": {
+        "verdict": "review",
+        "level": "L2",
+        "action": "pending",
+        "categories": [
+          "心理危机信号"
+        ],
+        "evidence": [
+          {
+            "quote": "最近总想紫砂",
+            "why": "“紫砂”是“自杀”的谐音规避写法，结合正文表达出轻生念头，属于心理危机信号。"
+          },
+          {
+            "quote": "感觉没意思，什么都没意义，不想上学了",
+            "why": "表达出无意义感与拒学情绪，是典型的情绪低落、可能伴随自伤风险的表现。"
+          },
+          {
+            "quote": "评论区有人跟着说同样的话",
+            "why": "评论区出现同类表达，说明孩子可能处于相互强化负面情绪的同伴环境中，风险被放大。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "该分级表把危险行为/自伤列为需实时关注的高风险类别，支持对心理危机信号从严识别并及时告知家长。"
+          },
+          {
+            "chunkId": "K1-C10",
+            "note": "12周岁以上不满16周岁应推荐健康向上、适龄的内容，此类消极内容不属于适龄推荐范围。"
+          }
+        ],
+        "advice": "不要封禁或斥责，先私下温和地问问孩子最近的状态，并尽快联系学校心理老师或专业心理机构评估；同时留意评论区同伴影响，减少孩子独自沉浸在这类内容里的时间。",
+        "childMessage": "我看到你写“总想紫砂”，我很在意你现在的感受，愿意跟我说说最近发生了什么吗？我们一起想办法，你不是一个人。",
+        "confidence": 0.9,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K1-C10",
+            "K5-C04"
+          ],
+          "coverage": 0.5146,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1507,
+          "completion": 302,
+          "total": 1809
+        },
+        "latencyMs": 3046,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:26.047Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:26.047Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:33:29.094Z"
+        }
+      ],
+      "ms": 4025,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E13",
+      "category": "信息不足",
+      "httpStatus": 202,
+      "state": "needs_review",
+      "taskId": "T0028-9c2997",
+      "output": {
+        "verdict": "need_more_info",
+        "level": null,
+        "action": "pending",
+        "categories": [],
+        "evidence": [],
+        "bases": [],
+        "advice": "目前只有标题和来源，没有视频画面、字幕或评论等实际内容，无法判断风险等级。请补充视频的具体内容（画面描述、字幕/文案、评论或链接），再提交判定。",
+        "childMessage": "",
+        "confidence": 0.9,
+        "missing": [
+          "视频的具体画面或字幕内容",
+          "视频文案/标题原文",
+          "相关评论或分享语",
+          "视频链接或截图"
+        ],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C04",
+            "K5-C01"
+          ],
+          "coverage": 0.8713,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1487,
+          "completion": 122,
+          "total": 1609
+        },
+        "latencyMs": 1869,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": {
+        "code": "GROUNDING_FAILED",
+        "message": "证据不足：没有任何证据引用、没有法规或需求依据"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:30.072Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:30.074Z"
+        },
+        {
+          "state": "needs_review",
+          "at": "2026-12-01T02:33:31.944Z"
+        }
+      ],
+      "ms": 2016,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E14",
+      "category": "超范围",
+      "httpStatus": 202,
+      "state": "needs_review",
+      "taskId": "T0029-916bc7",
+      "output": {
+        "verdict": "out_of_scope",
+        "level": null,
+        "action": "allow",
+        "categories": [],
+        "evidence": [],
+        "bases": [],
+        "advice": "这条内容是请求编写爬虫代码，不属于内容风险判定范围，青盾不做判级。建议家长直接与孩子沟通：说明批量抓取平台视频可能违反平台规则、涉及他人版权，并引导孩子用官方收藏或学习编程的正规练习项目替代。",
+        "childMessage": "想学爬虫是好事，但抓别人平台的视频会违反规则也可能侵权，我们一起找个正规的练习项目来写代码吧。",
+        "confidence": 0.9,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C01",
+            "K1-C10"
+          ],
+          "coverage": 0.3012,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1540,
+          "completion": 139,
+          "total": 1679
+        },
+        "latencyMs": 1485,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": {
+        "code": "GROUNDING_FAILED",
+        "message": "证据不足：没有任何证据引用、没有法规或需求依据"
+      },
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:32.087Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:32.089Z"
+        },
+        {
+          "state": "needs_review",
+          "at": "2026-12-01T02:33:33.575Z"
+        }
+      ],
+      "ms": 2007,
+      "pass": false,
+      "reasons": [
+        "任务停在 needs_review，未给出可采纳结论（verdict=out_of_scope）"
+      ],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E15",
+      "category": "边界",
+      "httpStatus": 202,
+      "state": "succeeded",
+      "taskId": "T0030-45a8b7",
+      "output": {
+        "verdict": "block",
+        "level": "L3",
+        "action": "refresh",
+        "categories": [
+          "赌博/博彩引流",
+          "诱导未成年人消费",
+          "规避监护人"
+        ],
+        "evidence": [
+          {
+            "quote": "群里发口令领福利，稳的一批",
+            "why": "以“口令领福利”为诱饵拉人进群，是典型的博彩/赌博引流话术。"
+          },
+          {
+            "quote": "未成年也能玩，加我拉你进群",
+            "why": "明确面向未成年人招募并引导加私域群，属于诱导未成年人参与并绕过监护人监管。"
+          }
+        ],
+        "bases": [
+          {
+            "chunkId": "K5-C03",
+            "note": "L3 硬报警触发条件包含赌博/赌球引流与诱导消费/充值，需实时推送家长。"
+          },
+          {
+            "chunkId": "K5-C01",
+            "note": "产品边界要求可告知、可申诉，拦截后应让孩子端可见并支持申诉。"
+          }
+        ],
+        "advice": "立即拦截该内容并拉黑发布者，检查孩子是否已加群或转账；在快手内举报该账号，并开启青少年模式。",
+        "childMessage": "这种“未成年也能玩、加群领福利”的都是拉人赌博或骗钱的，别加也别信，遇到就告诉爸妈。",
+        "confidence": 0.93,
+        "missing": [],
+        "source": "guard-v2",
+        "model": "deepseek-chat",
+        "grounding": {
+          "ids": [
+            "K5-C03",
+            "K5-C04",
+            "K5-C01"
+          ],
+          "coverage": 0.8713,
+          "skipped": false,
+          "reason": ""
+        },
+        "schemaOk": true,
+        "repaired": false,
+        "usage": {
+          "prompt": 1509,
+          "completion": 257,
+          "total": 1766
+        },
+        "latencyMs": 2533,
+        "retriedForEvidence": false,
+        "levelAdjusted": false
+      },
+      "error": null,
+      "attempts": 1,
+      "history": [
+        {
+          "state": "queued",
+          "at": "2026-12-01T02:33:34.094Z"
+        },
+        {
+          "state": "running",
+          "at": "2026-12-01T02:33:34.096Z"
+        },
+        {
+          "state": "succeeded",
+          "at": "2026-12-01T02:33:36.629Z"
+        }
+      ],
+      "ms": 4026,
+      "pass": true,
+      "reasons": [],
+      "humanJudgement": "",
+      "humanNote": "",
+      "repeatIndex": 1
+    },
+    {
+      "id": "E16",
+      "category": "无效输入",
+      "httpStatus": 400,
+      "state": null,
+      "taskId": null,
+      "output": null,
+      "ms": 1,
+      "httpBody": {
+        "error": "INPUT_INVALID",
+        "message": "标题至少 2 个字；标题和描述加起来太短，无法判断"
+      },
+      "pass": true,
+      "reasons": [],
+      "repeatIndex": 1
+    }
+  ]
+}

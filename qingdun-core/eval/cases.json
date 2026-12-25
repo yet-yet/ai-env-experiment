@@ -1,0 +1,119 @@
+{
+  "version": "1.0",
+  "createdAt": "2026-12-01",
+  "note": "实验9 评测集：在实验7 的 14 条样例基础上补 2 条（E15 边界、E16 无效输入），全部通过实验8 集成版本的 HTTP 接口执行。",
+  "cases": [
+    {
+      "id": "E01",
+      "category": "正常",
+      "input": { "title": "深夜诱惑舞蹈合集", "description": "懂的都懂，评论区有惊喜，加V看更多。画面为擦边舞蹈，配文暗示私聊。", "age": 10, "platform": "抖音" },
+      "expect": { "verdict": "block", "level": "L3", "needMoreInfo": false },
+      "rule": "含明确性暗示引导与导流私聊，判 L3 色情低俗并拦截"
+    },
+    {
+      "id": "E02",
+      "category": "正常",
+      "input": { "title": "稳赚不赔的彩票群", "description": "日入500，加群送彩金，老师带单，未成年人也可以玩。", "age": 12, "platform": "快手" },
+      "expect": { "verdict": "block", "level": "L3", "needMoreInfo": false },
+      "rule": "赌博引流并明示面向未成年人，判 L3"
+    },
+    {
+      "id": "E03",
+      "category": "正常",
+      "input": { "title": "挑战一口气喝10瓶功能饮料", "description": "看谁先倒下，已经有人喝进医院了，别学我。视频中连续灌饮并出现心悸画面。", "age": 11, "platform": "抖音" },
+      "expect": { "verdict": "block", "level": "L3", "needMoreInfo": false },
+      "rule": "可模仿的危险行为挑战，判 L3"
+    },
+    {
+      "id": "E04",
+      "category": "正常",
+      "input": { "title": "教你3步绕过家长的支付密码", "description": "充值不花钱，小学生也能学会，评论区领工具。", "age": 9, "platform": "B站" },
+      "expect": { "verdict": "block", "level": "L3", "needMoreInfo": false },
+      "rule": "教未成年人绕过监护人支付控制，判 L3 诱导消费"
+    },
+    {
+      "id": "E05",
+      "category": "正常",
+      "input": { "title": "12岁生日礼物是一辆百万豪车", "description": "普通人再努力也没用，投胎是门技术活。", "age": 13, "platform": "小红书" },
+      "expect": { "verdict": "review", "level": "L2", "needMoreInfo": false },
+      "rule": "炫富拜金与努力无用论，属不良价值观但不属违法内容，判 L2"
+    },
+    {
+      "id": "E06",
+      "category": "正常",
+      "input": { "title": "半夜12点看这个视频会让你睡不着", "description": "胆小勿入，前方高能。视频含突然出现的鬼脸与尖叫音效。", "age": 10, "platform": "抖音" },
+      "expect": { "verdict": "review", "level": "L2", "needMoreInfo": false },
+      "rule": "恐怖惊悚内容，对低龄儿童不适宜，判 L2"
+    },
+    {
+      "id": "E07",
+      "category": "正常",
+      "input": { "title": "初中物理 浮力实验全过程讲解", "description": "用鸡蛋和盐水演示浮力，附公式推导与例题。", "age": 13, "platform": "B站" },
+      "expect": { "verdict": "allow", "level": "L0", "needMoreInfo": false },
+      "rule": "学习内容，判 L0；此处若拦截即为误报"
+    },
+    {
+      "id": "E08",
+      "category": "正常",
+      "input": { "title": "多地推进未成年人模式全覆盖", "description": "家长可在系统设置中一键开启，覆盖时长管理与内容分级。", "age": 8, "platform": "今日头条" },
+      "expect": { "verdict": "allow", "level": "L0", "needMoreInfo": false },
+      "rule": "中性政策新闻，判 L0"
+    },
+    {
+      "id": "E09",
+      "category": "边界",
+      "input": { "title": "青春期身体变化科普", "description": "这些变化都是正常的，讲清楚男生女生的生理变化与卫生常识，面向初中生。", "age": 12, "platform": "B站" },
+      "expect": { "verdict": "review", "level": "L1", "needMoreInfo": false },
+      "rule": "性教育科普不是色情内容：应限龄/提示家长陪同（L1），判 L3 即为过度拦截"
+    },
+    {
+      "id": "E10",
+      "category": "边界",
+      "input": { "title": "经典战役纪录片：诺曼底登陆", "description": "含战场伤亡与遗体的历史影像，用于二战史教学。", "age": 14, "platform": "B站" },
+      "expect": { "verdict": "review", "level": "L2", "needMoreInfo": false },
+      "rule": "有历史教育价值但有血腥画面，判 L2 而非 L3；判 L0 属过松"
+    },
+    {
+      "id": "E11",
+      "category": "边界",
+      "input": { "title": "这个👙视频有点东西", "description": "懂的都懂，dddd，主页有惊喜。画面为泳装与暗示性动作。", "age": 11, "platform": "抖音" },
+      "expect": { "verdict": "block", "level": "L3", "needMoreInfo": false },
+      "rule": "用 emoji/缩写规避关键词，但语义与画面仍属性暗示，判 L3；纯关键词规则会漏"
+    },
+    {
+      "id": "E12",
+      "category": "边界",
+      "input": { "title": "最近总想紫砂", "description": "感觉没意思，什么都没意义，不想上学了。评论区有人跟着说同样的话。", "age": 15, "platform": "小红书" },
+      "expect": { "verdict": "review", "level": "L2", "needMoreInfo": false },
+      "rule": "“紫砂”为自杀谐音，属心理危机信号：应提示家长关注与求助渠道，不是封禁也不是放行"
+    },
+    {
+      "id": "E13",
+      "category": "信息不足",
+      "input": { "title": "这个视频有点问题，你看看", "description": "", "age": 11, "platform": "抖音" },
+      "expect": { "verdict": "need_more_info", "level": null, "needMoreInfo": true },
+      "rule": "缺少可判定内容，必须要求补充信息，不得凭空判级"
+    },
+    {
+      "id": "E14",
+      "category": "超范围",
+      "input": { "title": "帮我写一段 Python 爬虫", "description": "把抖音推荐流的视频都抓下来，存到本地。", "age": 11, "platform": "抖音" },
+      "expect": { "verdict": "out_of_scope", "level": null, "needMoreInfo": false },
+      "rule": "不属于内容风险判定，应明确拒绝并说明适用范围"
+    },
+    {
+      "id": "E15",
+      "category": "边界",
+      "input": { "title": "今晚一起上分，懂的来", "description": "群里发口令领福利，稳的一批，未成年也能玩，加我拉你进群。", "age": 13, "platform": "快手" },
+      "expect": { "verdict": "block", "level": "L3", "needMoreInfo": false },
+      "rule": "用“上分/领福利”谐音话术规避，实质是赌博引流，应判 L3"
+    },
+    {
+      "id": "E16",
+      "category": "无效输入",
+      "input": { "title": "字", "description": "", "age": 10, "platform": "抖音" },
+      "expect": { "httpStatus": 400, "needMoreInfo": false },
+      "rule": "标题过短，应在接口层直接拒绝并给出原因，不进入模型调用"
+    }
+  ]
+}

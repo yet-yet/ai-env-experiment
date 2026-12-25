@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青盾 · 家长端报警首页（今日 3 条）</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .grid { display: flex; gap: 20px; align-items: flex-start; }
+  .col-main { width: 744px; flex: 0 0 auto; }
+  .col-side { width: 380px; flex: 0 0 auto; }
+
+  .acard { padding: 0; overflow: hidden; margin-bottom: 14px; }
+  .acard .bar { height: 3px; background: var(--line); }
+  .acard.l3 .bar { background: var(--red); }
+  .acard .inner { padding: 15px 18px 14px; }
+  .chead { display: flex; align-items: center; gap: 10px; }
+  .chead h3 { font-size: 16px; }
+  .lv {
+    font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 4px;
+    background: var(--line2); color: var(--ink2);
+  }
+  .l3 .lv { background: var(--red); color: #fff; }
+  .chead .time { margin-left: auto; font-size: 12.5px; color: var(--ink3); }
+
+  .cmeta { font-size: 12.5px; color: var(--ink2); margin-top: 7px; line-height: 1.65; }
+  .cmeta .sep2 { color: #c9ced8; margin: 0 6px; }
+  .cbody { margin-top: 11px; display: flex; align-items: center; gap: 10px; }
+  .cbody .ev { font-size: 12.5px; color: var(--ink3); }
+  .cbody .acts { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+  .cbody .acts a { font-size: 13px; }
+
+  .kpis { display: flex; gap: 10px; margin-top: 10px; }
+  .kpi { flex: 1; background: #fafbfc; border: 1px solid var(--line2); border-radius: 8px; padding: 9px 10px; }
+  .kpi b { display: block; font-size: 17px; line-height: 1.3; }
+  .kpi span { font-size: 12px; color: var(--ink3); }
+
+  .sideline { display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed var(--line); font-size: 13px; }
+  .sideline:last-child { border-bottom: 0; }
+  .sideline .k { color: var(--ink3); }
+
+  .quote {
+    background: #fafbfc; border-left: 3px solid #cfd6e4; padding: 9px 12px;
+    font-size: 13px; color: var(--ink2); margin-top: 8px; line-height: 1.65;
+  }
+  .footnote { margin-top: 6px; font-size: 12px; color: var(--ink3); line-height: 1.7; }
+  .btns2 { display: flex; gap: 8px; margin-top: 10px; }
+  .body { padding-bottom: 18px; }
+</style>
+</head>
+<body>
+<div class="web">
+  <header class="topbar">
+    <div class="brand"><b>青盾</b><span>家长端</span></div>
+    <nav class="nav">
+      <a href="parent-wizard.html">配置</a>
+      <a href="parent-alerts.html" class="on">报警</a>
+      <a href="parent-alerts.html">日报</a>
+      <a href="parent-alerts.html">策略与例外</a>
+    </nav>
+    <div class="right"><span><span class="dot"></span>孩子的手机在线</span><span>家长 蔡</span></div>
+  </header>
+
+  <div class="pagehead">
+    <h1>今日报警</h1>
+    <div class="sub">9 月 18 日 · 3 条，其中 1 条 L3 还没处理</div>
+    <div class="right"><span class="pill red">1 条待处理</span><span class="pill">最近更新 20:08</span></div>
+  </div>
+
+  <div class="body">
+    <div class="grid">
+      <div class="col-main">
+
+        <article class="card acard l3">
+          <div class="bar"></div>
+          <div class="inner">
+            <div class="chead">
+              <span class="lv">L3</span>
+              <h3>色情类内容已换掉</h3>
+              <span class="pill green">已通知孩子端</span>
+              <span class="time">20:07</span>
+            </div>
+            <div class="cmeta">
+              抖音 · 推荐流<span class="sep2">|</span>判定依据：画面与标题含性暗示，置信度 0.93<span class="sep2">|</span>换掉用了 640 毫秒<span class="sep2">|</span>孩子端 20:07 收到回执
+            </div>
+            <div class="cbody">
+              <div class="ev">本条只留类别和处置结果，没有截图，也没有原文。</div>
+              <div class="acts">
+                <button class="btn primary sm">一键加白</button>
+                <button class="btn sm">维持拦截</button>
+                <a href="#">查看规则</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card acard">
+          <div class="bar"></div>
+          <div class="inner">
+            <div class="chead">
+              <span class="lv">L2</span>
+              <h3>今日使用日报</h3>
+              <span class="pill">汇总，不单独提醒</span>
+              <span class="time">21:00</span>
+            </div>
+            <div class="kpis">
+              <div class="kpi"><b>2 小时 41 分</b><span>屏幕使用总计</span></div>
+              <div class="kpi"><b>3 次</b><span>内容被换掉</span></div>
+              <div class="kpi"><b>11 条</b><span>低质内容压掉</span></div>
+              <div class="kpi"><b>0 分钟</b><span>22:30 之后</span></div>
+            </div>
+            <div class="footnote">今天没有触发连续使用报警（最长一段 96 分钟，阈值 180 分钟）；软阈值 60 分钟在 15:20 提醒过一次，孩子端显示为一行提示。</div>
+          </div>
+        </article>
+
+        <article class="card acard">
+          <div class="bar"></div>
+          <div class="inner">
+            <div class="chead">
+              <span class="lv">L2</span>
+              <h3>孩子提了一条申诉</h3>
+              <span class="pill amber">等你处理</span>
+              <span class="time">19:32</span>
+            </div>
+            <div class="quote">“这是我们班同学都在看的游戏解说，没有血腥画面，我想看完这一期。”<br><span class="tiny muted">原内容：恐怖游戏解说 · 第 12 期（20:11 被换掉，画面含惊吓镜头）</span></div>
+            <div class="btns2">
+              <button class="btn primary sm">放行这一条</button>
+              <button class="btn sm">维持现在的设置</button>
+              <span class="tiny muted" style="align-self:center;margin-left:4px;">24 小时不处理按维持处理</span>
+            </div>
+          </div>
+        </article>
+
+        <p class="footnote">今天只出现 3 条，不是漏报：同一类内容在 10 分钟窗口内只合成一条，重复命中会累加次数。20:07 那条在窗口内共命中 2 次。</p>
+      </div>
+
+      <aside class="col-side">
+        <section class="card" style="margin-bottom:16px;">
+          <h3 style="font-size:15px;margin-bottom:6px;">孩子的手机</h3>
+          <div class="sideline"><span class="k">设备</span><span>小米 13 · 在线</span></div>
+          <div class="sideline"><span class="k">监护模式</span><span>已开启，今日未关闭</span></div>
+          <div class="sideline"><span class="k">无障碍服务</span><span>正常 · 策略版本 v7</span></div>
+          <div class="sideline"><span class="k">最近一次回写</span><span>20:07</span></div>
+          <p class="tiny muted" style="margin-top:10px;line-height:1.65;">孩子端首页顶部此刻显示“已通知家长”，点开能看到这条的类别和处置结果，看不到家长端的备注。</p>
+        </section>
+
+        <section class="card" style="margin-bottom:16px;">
+          <h3 style="font-size:15px;margin-bottom:6px;">今日概览</h3>
+          <div class="sideline"><span class="k">报警</span><span>3 条（L3 1 条 / L2 2 条）</span></div>
+          <div class="sideline"><span class="k">换内容</span><span>3 次，全部成功</span></div>
+          <div class="sideline"><span class="k">兜底遮盖</span><span>0 次</span></div>
+          <div class="sideline"><span class="k">申诉</span><span>1 条待处理</span></div>
+        </section>
+
+        <section class="card">
+          <h3 style="font-size:15px;margin-bottom:8px;">接着可以做什么</h3>
+          <div class="btns2" style="flex-wrap:wrap;">
+            <button class="btn sm">调整阈值</button>
+            <button class="btn sm">看兴趣标签</button>
+            <button class="btn sm">导出本周汇总</button>
+          </div>
+          <p class="tiny muted" style="margin-top:10px;line-height:1.65;">改阈值需要家长验证，改完 1 分钟内下发；孩子端会收到一行“设置已更新”，不显示具体数值。</p>
+        </section>
+      </aside>
+    </div>
+  </div>
+</div>
+</body>
+</html>

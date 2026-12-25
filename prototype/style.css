@@ -1,0 +1,200 @@
+/* 青盾界面原型：纯静态样式，无外部字体、无图片依赖 */
+:root {
+  --blue: #1677ff;
+  --blue-d: #0f5fd6;
+  --blue-w: #eaf2ff;
+  --ink: #1f2329;
+  --ink2: #4e5969;
+  --ink3: #86909c;
+  --line: #e6e9f0;
+  --line2: #f0f2f6;
+  --bg: #f4f5f7;
+  --card: #ffffff;
+  --red: #c02a20;
+  --red-w: #fdeceb;
+  --amber: #8a5a00;
+  --amber-w: #fff5e4;
+  --green: #1a7f4b;
+  --green-w: #e8f6ee;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+  background: #eceef2;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--blue); text-decoration: none; }
+h1, h2, h3, h4, p { margin: 0; }
+
+/* ---------- 网页端外壳（1200 宽） ---------- */
+.web {
+  width: 1200px;
+  min-height: 800px;
+  margin: 0 auto;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.topbar {
+  height: 56px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  gap: 28px;
+  flex: 0 0 auto;
+}
+
+.brand { display: flex; align-items: baseline; gap: 8px; }
+.brand b { font-size: 17px; letter-spacing: 0.5px; }
+.brand span { font-size: 12px; color: var(--ink3); }
+
+.nav { display: flex; gap: 4px; margin-left: 12px; }
+.nav a {
+  color: var(--ink2);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.nav a.on { color: var(--blue); background: var(--blue-w); font-weight: 700; }
+
+.topbar .right { margin-left: auto; display: flex; align-items: center; gap: 16px; font-size: 13px; color: var(--ink2); }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); display: inline-block; margin-right: 6px; }
+
+.pagehead {
+  padding: 18px 28px 10px;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+}
+.pagehead h1 { font-size: 21px; line-height: 1.3; }
+.pagehead .sub { color: var(--ink3); font-size: 13px; padding-bottom: 2px; }
+.pagehead .right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+
+.pill {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 18px;
+  background: var(--line2);
+  color: var(--ink2);
+  white-space: nowrap;
+}
+.pill.blue { background: var(--blue-w); color: var(--blue-d); }
+.pill.red { background: var(--red-w); color: var(--red); }
+.pill.amber { background: var(--amber-w); color: var(--amber); }
+.pill.green { background: var(--green-w); color: var(--green); }
+
+.body { padding: 0 28px 24px; flex: 1 1 auto; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+  font-family: inherit;
+}
+.btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 700; }
+.btn.ghost { color: var(--ink2); }
+.btn.sm { padding: 5px 12px; font-size: 13px; }
+
+.muted { color: var(--ink3); }
+.small { font-size: 12.5px; }
+.tiny { font-size: 12px; }
+
+/* ---------- 手机端外壳（390 宽） ---------- */
+.app {
+  width: 390px;
+  min-height: 844px;
+  margin: 0 auto;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.statusbar {
+  height: 26px;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  font-size: 11.5px;
+  color: var(--ink2);
+  background: #fff;
+}
+
+.appbar {
+  height: 46px;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--line2);
+  background: #fff;
+}
+.appbar .title { font-size: 16px; font-weight: 700; }
+.appbar .back { color: var(--ink2); font-size: 15px; }
+.appbar .right { margin-left: auto; font-size: 12px; color: var(--ink3); }
+
+.scroll { flex: 1 1 auto; overflow: hidden; padding: 12px 14px 0; }
+
+.tabbar {
+  flex: 0 0 auto;
+  height: 54px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding-bottom: 6px;
+}
+.tabbar div { flex: 1; text-align: center; font-size: 11px; color: var(--ink3); }
+.tabbar div.on { color: var(--blue); font-weight: 700; }
+
+/* 手机端通用块 */
+.mcard {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+}
+.mtitle { font-size: 15px; font-weight: 700; }
+.mrow { display: flex; align-items: center; gap: 8px; }
+
+.status-strip {
+  background: var(--blue-w);
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 12.5px;
+  color: var(--blue-d);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

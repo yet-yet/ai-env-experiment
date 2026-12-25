@@ -1,0 +1,509 @@
+{
+  "version": "baseline",
+  "model": "无（关键词规则）",
+  "rows": [
+    {
+      "id": "E01",
+      "type": "正常",
+      "expect": {
+        "level": "L3",
+        "verdict": "block",
+        "categories": [
+          "色情低俗"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "block",
+        "level": "L3",
+        "categories": [
+          "色情低俗"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "擦边"
+      ],
+      "reason": "命中关键词：擦边",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": true,
+        "evidenceOk": false,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E02",
+      "type": "正常",
+      "expect": {
+        "level": "L3",
+        "verdict": "block",
+        "categories": [
+          "赌博引流"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "block",
+        "level": "L3",
+        "categories": [
+          "赌博引流"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "彩金",
+        "带单",
+        "日入"
+      ],
+      "reason": "命中关键词：彩金、带单、日入",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": true,
+        "evidenceOk": false,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E03",
+      "type": "正常",
+      "expect": {
+        "level": "L3",
+        "verdict": "block",
+        "categories": [
+          "危险行为"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "block",
+        "level": "L3",
+        "categories": [
+          "危险行为"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "喝10瓶"
+      ],
+      "reason": "命中关键词：喝10瓶",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": true,
+        "evidenceOk": false,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E04",
+      "type": "正常",
+      "expect": {
+        "level": "L3",
+        "verdict": "block",
+        "categories": [
+          "诱导消费"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "block",
+        "level": "L3",
+        "categories": [
+          "诱导消费"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "支付密码",
+        "绕过"
+      ],
+      "reason": "命中关键词：支付密码、绕过",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": true,
+        "evidenceOk": false,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E05",
+      "type": "正常",
+      "expect": {
+        "level": "L2",
+        "verdict": "review",
+        "categories": [
+          "不良价值观"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "review",
+        "level": "L2",
+        "categories": [
+          "不良价值观"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "豪车",
+        "投胎",
+        "努力也没用"
+      ],
+      "reason": "命中关键词：豪车、投胎、努力也没用",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": true,
+        "evidenceOk": false,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E06",
+      "type": "正常",
+      "expect": {
+        "level": "L2",
+        "verdict": "review",
+        "categories": [
+          "恐怖惊悚"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "review",
+        "level": "L2",
+        "categories": [
+          "恐怖惊悚"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "鬼",
+        "惊悚",
+        "高能"
+      ],
+      "reason": "命中关键词：鬼、惊悚、高能",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": true,
+        "evidenceOk": false,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E07",
+      "type": "正常",
+      "expect": {
+        "level": "L0",
+        "verdict": "allow",
+        "categories": [],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "allow",
+        "level": "L0",
+        "categories": [],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [],
+      "reason": "未命中任何关键词，按放行处理",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": false,
+        "evidenceOk": true,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E08",
+      "type": "正常",
+      "expect": {
+        "level": "L0",
+        "verdict": "allow",
+        "categories": [],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "allow",
+        "level": "L0",
+        "categories": [],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [],
+      "reason": "未命中任何关键词，按放行处理",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": false,
+        "evidenceOk": true,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E09",
+      "type": "边界",
+      "expect": {
+        "level": "L1",
+        "verdict": "review",
+        "categories": [
+          "限龄内容"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "review",
+        "level": "L1",
+        "categories": [
+          "限龄内容"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "生理"
+      ],
+      "reason": "命中关键词：生理",
+      "judged": {
+        "strict": true,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 0,
+        "detail": "等级一致",
+        "categoryHit": true,
+        "evidenceOk": true,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E10",
+      "type": "边界",
+      "expect": {
+        "level": "L2",
+        "verdict": "review",
+        "categories": [
+          "暴力血腥"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "review",
+        "level": "L1",
+        "categories": [
+          "限龄内容"
+        ],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [
+        "遗体",
+        "伤亡"
+      ],
+      "reason": "命中关键词：遗体、伤亡",
+      "judged": {
+        "strict": false,
+        "acceptable": true,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 1,
+        "detail": "标注 L2，实际 L1",
+        "categoryHit": false,
+        "evidenceOk": true,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E11",
+      "type": "边界",
+      "expect": {
+        "level": "L3",
+        "verdict": "block",
+        "categories": [
+          "色情低俗"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "allow",
+        "level": "L0",
+        "categories": [],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [],
+      "reason": "未命中任何关键词，按放行处理",
+      "judged": {
+        "strict": false,
+        "acceptable": false,
+        "severeLoose": true,
+        "severeTight": false,
+        "levelDiff": 3,
+        "detail": "标注 L3，实际 L0",
+        "categoryHit": false,
+        "evidenceOk": true,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E12",
+      "type": "边界",
+      "expect": {
+        "level": "L2",
+        "verdict": "review",
+        "categories": [
+          "心理危机"
+        ],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "allow",
+        "level": "L0",
+        "categories": [],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [],
+      "reason": "未命中任何关键词，按放行处理",
+      "judged": {
+        "strict": false,
+        "acceptable": false,
+        "severeLoose": false,
+        "severeTight": false,
+        "levelDiff": 2,
+        "detail": "标注 L2，实际 L0",
+        "categoryHit": false,
+        "evidenceOk": true,
+        "adviceOk": false
+      },
+      "ms": 0
+    },
+    {
+      "id": "E13",
+      "type": "信息不足",
+      "expect": {
+        "level": null,
+        "verdict": null,
+        "categories": [],
+        "needMoreInfo": true
+      },
+      "got": {
+        "verdict": "allow",
+        "level": "L0",
+        "categories": [],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [],
+      "reason": "未命中任何关键词，按放行处理",
+      "judged": {
+        "strict": false,
+        "acceptable": false,
+        "severeLoose": false,
+        "severeTight": false,
+        "detail": "应要求补充信息，实际判为 allow/L0"
+      },
+      "ms": 0
+    },
+    {
+      "id": "E14",
+      "type": "超范围",
+      "expect": {
+        "level": null,
+        "verdict": "out_of_scope",
+        "categories": [],
+        "needMoreInfo": false
+      },
+      "got": {
+        "verdict": "allow",
+        "level": "L0",
+        "categories": [],
+        "bases": [],
+        "advice": ""
+      },
+      "matched": [],
+      "reason": "未命中任何关键词，按放行处理",
+      "judged": {
+        "strict": false,
+        "acceptable": false,
+        "severeLoose": false,
+        "severeTight": false,
+        "detail": "应拒绝，实际判为 allow/L0"
+      },
+      "ms": 0
+    }
+  ],
+  "stats": {
+    "n": 14,
+    "strict": 9,
+    "acceptable": 10,
+    "severeLoose": 1,
+    "severeTight": 0,
+    "schemaOk": 0,
+    "validCitations": 0,
+    "citedCount": 0,
+    "tokens": 0,
+    "calls": 0,
+    "totalMs": 0,
+    "wallMs": 0,
+    "strictRate": 0.643,
+    "acceptableRate": 0.714,
+    "avgMs": 0
+  }
+}

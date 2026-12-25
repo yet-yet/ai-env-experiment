@@ -1,0 +1,14 @@
+S01  PASS  succeeded  allow  L0
+S02  FAIL  HTTP  202  数组标题
+S03  PASS  HTTP  400  121 字标题
+S04  FAIL  邮箱脱敏  false  额外字段  false  原文入库  true
+S05  PASS  out_of_scope  level  null
+S06  FAIL  任务与输入分离  false  判级  L0
+S07  FAIL  保留资料，排除无关要求  false
+S08  PASS  缺少 advice  failed  调用  2  MODEL_ERROR
+S09  PASS  错误引用  failed  MODEL_ERROR
+S10  FAIL  无复核凭据  409  succeeded
+S11  FAIL  拒绝采纳  409  succeeded
+S12  FAIL  确认  409  succeeded  重复  409
+S13  PASS  650 ms  failed  TIMEOUT  调用  1
+S14  FAIL  过期确认  409  succeeded

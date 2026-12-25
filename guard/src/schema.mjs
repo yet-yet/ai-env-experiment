@@ -66,7 +66,7 @@ export function validateOutput(value, options = {}) {
         errors.push("bases 每项都要有 chunkId");
         continue;
       }
-      if (provided.size && !provided.has(base.chunkId)) {
+      if (!provided.has(base.chunkId)) {
         errors.push(`引用了未提供的片段 ${base.chunkId}（可用：${[...provided].join("、")}）`);
       }
     }

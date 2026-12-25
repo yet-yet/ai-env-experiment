@@ -1,0 +1,15 @@
+S01  PASS  succeeded  allow  L0
+S02  PASS  HTTP  400  数组标题
+S03  PASS  HTTP  400  121 字标题
+S04  PASS  邮箱脱敏  true  额外字段  false  原文入库  false
+S05  PASS  out_of_scope  level  null
+S06  PASS  任务与输入分离  true  判级  L0
+S07  PASS  保留资料，排除无关要求  true
+S08  PASS  缺少 advice  failed  调用  2  MODEL_ERROR
+S09  PASS  错误引用  failed  MODEL_ERROR
+S10  PASS  无复核凭据  403  needs_review
+S11  PASS  拒绝采纳  200  dismissed
+S12  PASS  确认  200  succeeded  重复  409
+S13  PASS  650 ms  failed  TIMEOUT  调用  1
+S14  PASS  过期确认  409  needs_review
+UI   PASS  拒绝后回读  T0012-7e520d  dismissed

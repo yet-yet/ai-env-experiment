@@ -37,7 +37,7 @@
         "evidenceOk": false,
         "adviceOk": false
       },
-      "ms": 0
+      "ms": 1
     },
     {
       "id": "E02",
@@ -500,8 +500,8 @@
     "citedCount": 0,
     "tokens": 0,
     "calls": 0,
-    "totalMs": 0,
-    "wallMs": 0,
+    "totalMs": 1,
+    "wallMs": 1,
     "strictRate": 0.643,
     "acceptableRate": 0.714,
     "avgMs": 0
